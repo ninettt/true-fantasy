@@ -43,21 +43,22 @@ desktop.ini
 sysinfo.txt
 crashlytics-build.properties
 
-# Editor 插件自动生成
+# Editor 鎻掍欢鑷姩鐢熸垚
 [Aa]ssets/AssetStoreTools*
 [Aa]ssets/Plugins/Editor/JetBrains*
 [Aa]ssets/Plugins/Editor/Rider*
 
-# 临时 / 备份 / 合并残留
+# 涓存椂 / 澶囦唤 / 鍚堝苟娈嬬暀
 *.tmp
 *.bak
 *.orig
 *.rej
 ~$*
 
-# 本地记录
+# 鏈湴璁板綍
 *.log
 *.pid
 
-# Unity �༭���Զ�����
+# Unity 编辑器自动备份
 *.bak-*
+*.slnx
