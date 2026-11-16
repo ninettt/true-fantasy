@@ -1,0 +1,984 @@
+fileFormatVersion: 2
+guid: ed329459c8848fa458d252ff1c8a83d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3345101353207251362
+    second: claw-swipe_0
+  - first:
+      213: -4854428160667080922
+    second: claw-swipe_1
+  - first:
+      213: -3038866001330410841
+    second: claw-swipe_2
+  - first:
+      213: 1143953963712023825
+    second: claw-swipe_3
+  - first:
+      213: 1205818456130398101
+    second: claw-swipe_4
+  - first:
+      213: -4589573994709305185
+    second: claw-swipe_5
+  - first:
+      213: 187204333518516701
+    second: claw-swipe_6
+  - first:
+      213: 8398474987963988014
+    second: claw-swipe_7
+  - first:
+      213: -7644191172434241343
+    second: claw-swipe_8
+  - first:
+      213: 6188728615144788802
+    second: claw-swipe_9
+  - first:
+      213: 8286287467946160774
+    second: claw-swipe_10
+  - first:
+      213: -2126905827650893431
+    second: claw-swipe_11
+  - first:
+      213: -911704105306890723
+    second: claw-swipe_12
+  - first:
+      213: 7318742801350046824
+    second: claw-swipe_13
+  - first:
+      213: -7521361618297583006
+    second: claw-swipe_14
+  - first:
+      213: -2899367738293378926
+    second: claw-swipe_15
+  - first:
+      213: 3506525949335373101
+    second: claw-swipe_16
+  - first:
+      213: 1923532026768641249
+    second: claw-swipe_17
+  - first:
+      213: 8904256423315056664
+    second: claw-swipe_18
+  - first:
+      213: -2959106019790873305
+    second: claw-swipe_19
+  - first:
+      213: 4831254807609393993
+    second: claw-swipe_20
+  - first:
+      213: 7186638465141532753
+    second: claw-swipe_21
+  - first:
+      213: 3137717896794230970
+    second: claw-swipe_22
+  - first:
+      213: -4970189353567292584
+    second: claw-swipe_23
+  - first:
+      213: 8168067682210366681
+    second: claw-swipe_24
+  - first:
+      213: -1349193045547192609
+    second: claw-swipe_25
+  - first:
+      213: -1775597231081912487
+    second: claw-swipe_26
+  - first:
+      213: -4605059379486996263
+    second: claw-swipe_27
+  - first:
+      213: -1327186089178829019
+    second: claw-swipe_28
+  - first:
+      213: -8162702832532839548
+    second: claw-swipe_29
+  - first:
+      213: -3966672375536808522
+    second: claw-swipe_30
+  - first:
+      213: -180744674853833740
+    second: melee_claw-swipe_000
+  - first:
+      213: -5651837645438804270
+    second: melee_claw-swipe_001
+  - first:
+      213: 307690515040221767
+    second: melee_claw-swipe_002
+  - first:
+      213: 7129192431709209263
+    second: melee_claw-swipe_003
+  - first:
+      213: -1755197327254361045
+    second: melee_claw-swipe_004
+  - first:
+      213: 9025661785485273579
+    second: melee_claw-swipe_005
+  - first:
+      213: 3942743866946405430
+    second: melee_claw-swipe_006
+  - first:
+      213: -2936387066040416568
+    second: melee_claw-swipe_007
+  - first:
+      213: -2484862316966126650
+    second: melee_claw-swipe_008
+  - first:
+      213: -1922672088313264173
+    second: melee_claw-swipe_009
+  - first:
+      213: -365619619768804982
+    second: melee_claw-swipe_010
+  - first:
+      213: -168988776360356292
+    second: melee_claw-swipe_011
+  - first:
+      213: 1679206923709295271
+    second: melee_claw-swipe_012
+  - first:
+      213: -6911738563566389879
+    second: melee_claw-swipe_013
+  - first:
+      213: 5230515013691180659
+    second: melee_claw-swipe_014
+  - first:
+      213: 3081713715180414087
+    second: melee_claw-swipe_015
+  - first:
+      213: 4736182396202398605
+    second: melee_claw-swipe_016
+  - first:
+      213: -8977549414304437840
+    second: melee_claw-swipe_017
+  - first:
+      213: 2210269010173002678
+    second: melee_claw-swipe_018
+  - first:
+      213: -8170663767029154860
+    second: melee_claw-swipe_019
+  - first:
+      213: 663654864067701868
+    second: melee_claw-swipe_020
+  - first:
+      213: -5083879021564141723
+    second: melee_claw-swipe_021
+  - first:
+      213: -8658839556988202355
+    second: melee_claw-swipe_022
+  - first:
+      213: -3528929576915033184
+    second: melee_claw-swipe_023
+  - first:
+      213: 7680114766866818530
+    second: melee_claw-swipe_024
+  - first:
+      213: 4646750174124394937
+    second: melee_claw-swipe_025
+  - first:
+      213: 942669550965524109
+    second: melee_claw-swipe_026
+  - first:
+      213: 9022739827687400221
+    second: melee_claw-swipe_027
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: melee_claw-swipe_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f33b440daddd7df0800000000000000
+      internalID: -180744674853833740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_001
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de907f2b93a091b0800000000000000
+      internalID: -5651837645438804270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_002
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74abab9a4e2254400800000000000000
+      internalID: 307690515040221767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa24e6b9ebaffe260800000000000000
+      internalID: 7129192431709209263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_004
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ce94e845944a7e0800000000000000
+      internalID: -1755197327254361045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9eaaae297914d70800000000000000
+      internalID: 9025661785485273579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_006
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634c0bd48a077b630800000000000000
+      internalID: 3942743866946405430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_007
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c60c95658bdf37d0800000000000000
+      internalID: -2936387066040416568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_008
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbda7953eef38dd0800000000000000
+      internalID: -2484862316966126650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_009
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d787842ceb4155e0800000000000000
+      internalID: -1922672088313264173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8954c894ee0deaf0800000000000000
+      internalID: -365619619768804982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_011
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36530e6a91a7adf0800000000000000
+      internalID: -168988776360356292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_012
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aaa110eccdbd4710800000000000000
+      internalID: 1679206923709295271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_013
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985b14a75629410a0800000000000000
+      internalID: -6911738563566389879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_014
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376096741b5869840800000000000000
+      internalID: 5230515013691180659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78427ccdb4274ca20800000000000000
+      internalID: 3081713715180414087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_016
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d833a15cbcc4ab140800000000000000
+      internalID: 4736182396202398605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_017
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b92ede6f56596380800000000000000
+      internalID: -8977549414304437840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_018
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b38a6944f37cae10800000000000000
+      internalID: 2210269010173002678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_019
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db721b0898fb9e80800000000000000
+      internalID: -8170663767029154860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c273a2596c53900800000000000000
+      internalID: 663654864067701868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_021
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fdb9627fe6279b0800000000000000
+      internalID: -5083879021564141723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_022
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d821e96ac4f95d780800000000000000
+      internalID: -8658839556988202355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_023
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a32c923f39b60fc0800000000000000
+      internalID: -3528929576915033184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_024
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5245180bf359a60800000000000000
+      internalID: 7680114766866818530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b94ba0f9a29c7040800000000000000
+      internalID: 4646750174124394937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_026
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8680ed46f8051d00800000000000000
+      internalID: 942669550965524109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_claw-swipe_027
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13a31a9116373d70800000000000000
+      internalID: 9022739827687400221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      claw-swipe_0: -3345101353207251362
+      claw-swipe_1: -4854428160667080922
+      claw-swipe_10: 8286287467946160774
+      claw-swipe_11: -2126905827650893431
+      claw-swipe_12: -911704105306890723
+      claw-swipe_13: 7318742801350046824
+      claw-swipe_14: -7521361618297583006
+      claw-swipe_15: -2899367738293378926
+      claw-swipe_16: 3506525949335373101
+      claw-swipe_17: 1923532026768641249
+      claw-swipe_18: 8904256423315056664
+      claw-swipe_19: -2959106019790873305
+      claw-swipe_2: -3038866001330410841
+      claw-swipe_20: 4831254807609393993
+      claw-swipe_21: 7186638465141532753
+      claw-swipe_22: 3137717896794230970
+      claw-swipe_23: -4970189353567292584
+      claw-swipe_24: 8168067682210366681
+      claw-swipe_25: -1349193045547192609
+      claw-swipe_26: -1775597231081912487
+      claw-swipe_27: -4605059379486996263
+      claw-swipe_28: -1327186089178829019
+      claw-swipe_29: -8162702832532839548
+      claw-swipe_3: 1143953963712023825
+      claw-swipe_30: -3966672375536808522
+      claw-swipe_4: 1205818456130398101
+      claw-swipe_5: -4589573994709305185
+      claw-swipe_6: 187204333518516701
+      claw-swipe_7: 8398474987963988014
+      claw-swipe_8: -7644191172434241343
+      claw-swipe_9: 6188728615144788802
+      melee_claw-swipe_000: -180744674853833740
+      melee_claw-swipe_001: -5651837645438804270
+      melee_claw-swipe_002: 307690515040221767
+      melee_claw-swipe_003: 7129192431709209263
+      melee_claw-swipe_004: -1755197327254361045
+      melee_claw-swipe_005: 9025661785485273579
+      melee_claw-swipe_006: 3942743866946405430
+      melee_claw-swipe_007: -2936387066040416568
+      melee_claw-swipe_008: -2484862316966126650
+      melee_claw-swipe_009: -1922672088313264173
+      melee_claw-swipe_010: -365619619768804982
+      melee_claw-swipe_011: -168988776360356292
+      melee_claw-swipe_012: 1679206923709295271
+      melee_claw-swipe_013: -6911738563566389879
+      melee_claw-swipe_014: 5230515013691180659
+      melee_claw-swipe_015: 3081713715180414087
+      melee_claw-swipe_016: 4736182396202398605
+      melee_claw-swipe_017: -8977549414304437840
+      melee_claw-swipe_018: 2210269010173002678
+      melee_claw-swipe_019: -8170663767029154860
+      melee_claw-swipe_020: 663654864067701868
+      melee_claw-swipe_021: -5083879021564141723
+      melee_claw-swipe_022: -8658839556988202355
+      melee_claw-swipe_023: -3528929576915033184
+      melee_claw-swipe_024: 7680114766866818530
+      melee_claw-swipe_025: 4646750174124394937
+      melee_claw-swipe_026: 942669550965524109
+      melee_claw-swipe_027: 9022739827687400221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1070 @@
+fileFormatVersion: 2
+guid: 738464e44d6590342a717b432cc7647a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7157885593535305640
+    second: double-slash_0
+  - first:
+      213: 6673002831235116675
+    second: double-slash_1
+  - first:
+      213: 781999880324154445
+    second: double-slash_2
+  - first:
+      213: -7399707042992689028
+    second: double-slash_3
+  - first:
+      213: -1655894543619751470
+    second: double-slash_4
+  - first:
+      213: -5813143170549438682
+    second: double-slash_5
+  - first:
+      213: -7455249267150332254
+    second: double-slash_6
+  - first:
+      213: -7288956108264170003
+    second: double-slash_7
+  - first:
+      213: 3117805501837117625
+    second: double-slash_8
+  - first:
+      213: -7416879794412907630
+    second: double-slash_9
+  - first:
+      213: -9148449662793721352
+    second: double-slash_10
+  - first:
+      213: -2194199404726248309
+    second: double-slash_11
+  - first:
+      213: 8923479065110497846
+    second: double-slash_12
+  - first:
+      213: 4334758377788184843
+    second: double-slash_13
+  - first:
+      213: -940245128679127712
+    second: double-slash_14
+  - first:
+      213: -5719102538311952840
+    second: double-slash_15
+  - first:
+      213: -8729140371351747689
+    second: double-slash_16
+  - first:
+      213: 438119027878537799
+    second: double-slash_17
+  - first:
+      213: -2819920675775258722
+    second: double-slash_18
+  - first:
+      213: -5192178855331426204
+    second: double-slash_19
+  - first:
+      213: 6838320195481354398
+    second: double-slash_20
+  - first:
+      213: 6960361048873415647
+    second: double-slash_21
+  - first:
+      213: 4756198230007179075
+    second: double-slash_22
+  - first:
+      213: 1802682133789495403
+    second: double-slash_23
+  - first:
+      213: -426706511988400958
+    second: double-slash_24
+  - first:
+      213: -1100906332484842424
+    second: double-slash_25
+  - first:
+      213: -3181726586197632744
+    second: double-slash_26
+  - first:
+      213: 6362175322409539860
+    second: double-slash_27
+  - first:
+      213: -1161864156516504348
+    second: double-slash_28
+  - first:
+      213: -231815373637251346
+    second: double-slash_29
+  - first:
+      213: 1595847101093714118
+    second: double-slash_30
+  - first:
+      213: -7213390797512753009
+    second: double-slash_31
+  - first:
+      213: 654116757253466945
+    second: double-slash_32
+  - first:
+      213: 5337861970851757205
+    second: double-slash_33
+  - first:
+      213: 7336672236933409782
+    second: double-slash_34
+  - first:
+      213: 1921865972553742312
+    second: double-slash_35
+  - first:
+      213: -2741438552234086481
+    second: double-slash_36
+  - first:
+      213: 7169435103415440833
+    second: double-slash_37
+  - first:
+      213: -1286940449570356284
+    second: double-slash_38
+  - first:
+      213: -1681828845420546106
+    second: double-slash_39
+  - first:
+      213: 7742711675702509275
+    second: double-slash_40
+  - first:
+      213: -8366146913542574589
+    second: double-slash_41
+  - first:
+      213: -8726857664625330652
+    second: double-slash_42
+  - first:
+      213: 3364551633804332010
+    second: double-slash_43
+  - first:
+      213: -1038579663610958704
+    second: double-slash_44
+  - first:
+      213: -3906012451404229891
+    second: double-slash_45
+  - first:
+      213: 5925340426052595911
+    second: double-slash_46
+  - first:
+      213: 6589115910346397887
+    second: double-slash_47
+  - first:
+      213: -4402696675997977612
+    second: double-slash_48
+  - first:
+      213: -8254194666445738865
+    second: double-slash_49
+  - first:
+      213: -7240180885908393603
+    second: double-slash_50
+  - first:
+      213: -3305225030534214141
+    second: double-slash_51
+  - first:
+      213: -362358045962521211
+    second: double-slash_52
+  - first:
+      213: 1948440412082001376
+    second: double-slash_53
+  - first:
+      213: 5910461257979502800
+    second: double-slash_54
+  - first:
+      213: 7940450035359036661
+    second: double-slash_55
+  - first:
+      213: -5515288478563973985
+    second: double-slash_56
+  - first:
+      213: 353334448353803718
+    second: double-slash_57
+  - first:
+      213: -3878514333879363055
+    second: double-slash_58
+  - first:
+      213: -2096801443557645811
+    second: double-slash_59
+  - first:
+      213: 6091946520378106359
+    second: double-slash_60
+  - first:
+      213: 5530922354167754540
+    second: double-slash_61
+  - first:
+      213: 4201159582149052613
+    second: double-slash_62
+  - first:
+      213: 9117940077490705651
+    second: double-slash_63
+  - first:
+      213: -7826389844240379044
+    second: double-slash_64
+  - first:
+      213: 2349747529777061096
+    second: double-slash_65
+  - first:
+      213: -8028581771586851517
+    second: double-slash_66
+  - first:
+      213: -7979817951192646200
+    second: double-slash_67
+  - first:
+      213: 8935277343716331621
+    second: double-slash_68
+  - first:
+      213: 3056287021960165128
+    second: double-slash_69
+  - first:
+      213: -8615127629387771321
+    second: double-slash_70
+  - first:
+      213: -4083673825985783778
+    second: double-slash_71
+  - first:
+      213: -1693215327270745290
+    second: melee_double-slash_000
+  - first:
+      213: -181750752385168714
+    second: melee_double-slash_001
+  - first:
+      213: 2415105837575009847
+    second: melee_double-slash_002
+  - first:
+      213: -2469091562411760527
+    second: melee_double-slash_003
+  - first:
+      213: -7541839389933091207
+    second: melee_double-slash_004
+  - first:
+      213: 843269072144668966
+    second: melee_double-slash_005
+  - first:
+      213: -856868209840359904
+    second: melee_double-slash_006
+  - first:
+      213: -3498495786003461393
+    second: melee_double-slash_007
+  - first:
+      213: 8995456625799172411
+    second: melee_double-slash_008
+  - first:
+      213: 7651087198619800998
+    second: melee_double-slash_009
+  - first:
+      213: -7400764694082162393
+    second: melee_double-slash_010
+  - first:
+      213: -8735772925406809934
+    second: melee_double-slash_011
+  - first:
+      213: 5668524094301468875
+    second: melee_double-slash_012
+  - first:
+      213: -7927575945588445276
+    second: melee_double-slash_013
+  - first:
+      213: -952282246335338215
+    second: melee_double-slash_014
+  - first:
+      213: -3705657122347066761
+    second: melee_double-slash_015
+  - first:
+      213: -3689153797054105652
+    second: melee_double-slash_016
+  - first:
+      213: -7571570072164739611
+    second: melee_double-slash_017
+  - first:
+      213: -1210129002052080297
+    second: melee_double-slash_018
+  - first:
+      213: 9070092917024637936
+    second: melee_double-slash_019
+  - first:
+      213: 4407763809238656870
+    second: melee_double-slash_020
+  - first:
+      213: -5668290847365144655
+    second: melee_double-slash_021
+  - first:
+      213: 1108293290811644283
+    second: melee_double-slash_022
+  - first:
+      213: 6278046733829759389
+    second: melee_double-slash_023
+  - first:
+      213: -5943037432711672524
+    second: melee_double-slash_024
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: melee_double-slash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bc7c181ad7088e0800000000000000
+      internalID: -1693215327270745290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_001
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba0c6657aa4a7df0800000000000000
+      internalID: -181750752385168714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_002
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73671a7a6fd248120800000000000000
+      internalID: 2415105837575009847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_003
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17468884e460cbdd0800000000000000
+      internalID: -2469091562411760527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_004
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9764df18801065790800000000000000
+      internalID: -7541839389933091207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6299147d0c4e3bb00800000000000000
+      internalID: 843269072144668966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_006
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026f32d27eacb14f0800000000000000
+      internalID: -856868209840359904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_007
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea00135e98d27fc0800000000000000
+      internalID: -3498495786003461393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_008
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b319135242846dc70800000000000000
+      internalID: 8995456625799172411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_009
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5954b154f1e2a60800000000000000
+      internalID: 7651087198619800998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721fafeb8b33b4990800000000000000
+      internalID: -7400764694082162393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_011
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0f6a6fecc44c680800000000000000
+      internalID: -8735772925406809934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_012
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8f49171a4aaae40800000000000000
+      internalID: 5668524094301468875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_013
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afe449fda79bf190800000000000000
+      internalID: -7927575945588445276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_014
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9196545a750d8c2f0800000000000000
+      internalID: -952282246335338215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a5b1b0b7cd29cc0800000000000000
+      internalID: -3705657122347066761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_016
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc77ec4ea2e7dccc0800000000000000
+      internalID: -3689153797054105652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_017
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e554a0a2216ce690800000000000000
+      internalID: -7571570072164739611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_018
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75da94c8512c43fe0800000000000000
+      internalID: -1210129002052080297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_019
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f34a0fd3717fdd70800000000000000
+      internalID: 9070092917024637936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6672e77c4d58b2d30800000000000000
+      internalID: 4407763809238656870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_021
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfd337918f2651b0800000000000000
+      internalID: -5668290847365144655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_022
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79d6c140e2716f00800000000000000
+      internalID: 1108293290811644283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_023
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91693ded3a102750800000000000000
+      internalID: 6278046733829759389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_double-slash_024
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d0f5841f6168da0800000000000000
+      internalID: -5943037432711672524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      double-slash_0: -7157885593535305640
+      double-slash_1: 6673002831235116675
+      double-slash_10: -9148449662793721352
+      double-slash_11: -2194199404726248309
+      double-slash_12: 8923479065110497846
+      double-slash_13: 4334758377788184843
+      double-slash_14: -940245128679127712
+      double-slash_15: -5719102538311952840
+      double-slash_16: -8729140371351747689
+      double-slash_17: 438119027878537799
+      double-slash_18: -2819920675775258722
+      double-slash_19: -5192178855331426204
+      double-slash_2: 781999880324154445
+      double-slash_20: 6838320195481354398
+      double-slash_21: 6960361048873415647
+      double-slash_22: 4756198230007179075
+      double-slash_23: 1802682133789495403
+      double-slash_24: -426706511988400958
+      double-slash_25: -1100906332484842424
+      double-slash_26: -3181726586197632744
+      double-slash_27: 6362175322409539860
+      double-slash_28: -1161864156516504348
+      double-slash_29: -231815373637251346
+      double-slash_3: -7399707042992689028
+      double-slash_30: 1595847101093714118
+      double-slash_31: -7213390797512753009
+      double-slash_32: 654116757253466945
+      double-slash_33: 5337861970851757205
+      double-slash_34: 7336672236933409782
+      double-slash_35: 1921865972553742312
+      double-slash_36: -2741438552234086481
+      double-slash_37: 7169435103415440833
+      double-slash_38: -1286940449570356284
+      double-slash_39: -1681828845420546106
+      double-slash_4: -1655894543619751470
+      double-slash_40: 7742711675702509275
+      double-slash_41: -8366146913542574589
+      double-slash_42: -8726857664625330652
+      double-slash_43: 3364551633804332010
+      double-slash_44: -1038579663610958704
+      double-slash_45: -3906012451404229891
+      double-slash_46: 5925340426052595911
+      double-slash_47: 6589115910346397887
+      double-slash_48: -4402696675997977612
+      double-slash_49: -8254194666445738865
+      double-slash_5: -5813143170549438682
+      double-slash_50: -7240180885908393603
+      double-slash_51: -3305225030534214141
+      double-slash_52: -362358045962521211
+      double-slash_53: 1948440412082001376
+      double-slash_54: 5910461257979502800
+      double-slash_55: 7940450035359036661
+      double-slash_56: -5515288478563973985
+      double-slash_57: 353334448353803718
+      double-slash_58: -3878514333879363055
+      double-slash_59: -2096801443557645811
+      double-slash_6: -7455249267150332254
+      double-slash_60: 6091946520378106359
+      double-slash_61: 5530922354167754540
+      double-slash_62: 4201159582149052613
+      double-slash_63: 9117940077490705651
+      double-slash_64: -7826389844240379044
+      double-slash_65: 2349747529777061096
+      double-slash_66: -8028581771586851517
+      double-slash_67: -7979817951192646200
+      double-slash_68: 8935277343716331621
+      double-slash_69: 3056287021960165128
+      double-slash_7: -7288956108264170003
+      double-slash_70: -8615127629387771321
+      double-slash_71: -4083673825985783778
+      double-slash_8: 3117805501837117625
+      double-slash_9: -7416879794412907630
+      melee_double-slash_000: -1693215327270745290
+      melee_double-slash_001: -181750752385168714
+      melee_double-slash_002: 2415105837575009847
+      melee_double-slash_003: -2469091562411760527
+      melee_double-slash_004: -7541839389933091207
+      melee_double-slash_005: 843269072144668966
+      melee_double-slash_006: -856868209840359904
+      melee_double-slash_007: -3498495786003461393
+      melee_double-slash_008: 8995456625799172411
+      melee_double-slash_009: 7651087198619800998
+      melee_double-slash_010: -7400764694082162393
+      melee_double-slash_011: -8735772925406809934
+      melee_double-slash_012: 5668524094301468875
+      melee_double-slash_013: -7927575945588445276
+      melee_double-slash_014: -952282246335338215
+      melee_double-slash_015: -3705657122347066761
+      melee_double-slash_016: -3689153797054105652
+      melee_double-slash_017: -7571570072164739611
+      melee_double-slash_018: -1210129002052080297
+      melee_double-slash_019: 9070092917024637936
+      melee_double-slash_020: 4407763809238656870
+      melee_double-slash_021: -5668290847365144655
+      melee_double-slash_022: 1108293290811644283
+      melee_double-slash_023: 6278046733829759389
+      melee_double-slash_024: -5943037432711672524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

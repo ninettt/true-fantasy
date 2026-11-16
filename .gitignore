@@ -42,3 +42,22 @@ desktop.ini
 # Crash reports
 sysinfo.txt
 crashlytics-build.properties
+
+# Editor 插件自动生成
+[Aa]ssets/AssetStoreTools*
+[Aa]ssets/Plugins/Editor/JetBrains*
+[Aa]ssets/Plugins/Editor/Rider*
+
+# 临时 / 备份 / 合并残留
+*.tmp
+*.bak
+*.orig
+*.rej
+~$*
+
+# 本地记录
+*.log
+*.pid
+
+# Unity �༭���Զ�����
+*.bak-*

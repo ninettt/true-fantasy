@@ -1,0 +1,63 @@
+using UnityEngine;
+
+public class Bullet : MonoBehaviour
+{
+    public float damage;
+    public float per;
+    public float speed;
+    public float intPer;
+
+
+    Rigidbody2D rigid;
+
+    private void Awake()
+    {
+        rigid = GetComponent<Rigidbody2D>();
+    }
+
+    public void Update()
+    {
+        if (Vector2.Distance(transform.position, GameManager.instance.player.transform.position) > 40f)
+        {
+            gameObject.SetActive(false);
+        }
+    }
+
+    public void Init(Vector2 dir)
+    {
+        
+        per = intPer;
+
+        if (per >= 0)
+        {
+            rigid.linearVelocity = dir * speed;
+        }
+    }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Enemy"))
+        {
+            per--;
+            collision.GetComponent<Enemy>().TakeDamage(damage);
+
+            if (per < 0)
+            {
+                rigid.linearVelocity = Vector2.zero;
+                gameObject.SetActive(false);
+            }
+            return;
+        }
+
+        
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Wall"))
+        {
+            
+            rigid.linearVelocity = Vector2.Reflect(-collision.relativeVelocity.normalized, collision.GetContact(0).normal) * speed;
+            transform.up = rigid.linearVelocity;
+        }
+    }
+}

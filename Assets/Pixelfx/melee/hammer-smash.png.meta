@@ -1,0 +1,2310 @@
+fileFormatVersion: 2
+guid: 83046d928bc3935409f42fc4d7e6cf8a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -952104008313841708
+    second: hammer-smash_0
+  - first:
+      213: -6662958556995863277
+    second: hammer-smash_1
+  - first:
+      213: 9151424154147782213
+    second: hammer-smash_2
+  - first:
+      213: 3568013630773658706
+    second: hammer-smash_3
+  - first:
+      213: 6625241845798581201
+    second: hammer-smash_4
+  - first:
+      213: 3094985648380134031
+    second: hammer-smash_5
+  - first:
+      213: 7730693564023894637
+    second: hammer-smash_6
+  - first:
+      213: 602656002417051610
+    second: hammer-smash_7
+  - first:
+      213: -2276009500988801062
+    second: hammer-smash_8
+  - first:
+      213: -4019949651614498742
+    second: hammer-smash_9
+  - first:
+      213: -3325953154028225831
+    second: hammer-smash_10
+  - first:
+      213: -7899625885913624325
+    second: hammer-smash_11
+  - first:
+      213: 8630738051397391530
+    second: hammer-smash_12
+  - first:
+      213: -5905449956380325351
+    second: hammer-smash_13
+  - first:
+      213: -6618263799069228416
+    second: hammer-smash_14
+  - first:
+      213: -565509112712917428
+    second: hammer-smash_15
+  - first:
+      213: -1708879479202008830
+    second: hammer-smash_16
+  - first:
+      213: -6301819628941473286
+    second: hammer-smash_17
+  - first:
+      213: 2626531574416551199
+    second: hammer-smash_18
+  - first:
+      213: 7374688919387765562
+    second: hammer-smash_19
+  - first:
+      213: -1384040055126497431
+    second: hammer-smash_20
+  - first:
+      213: -7256775697679032022
+    second: hammer-smash_21
+  - first:
+      213: -4541925799585562884
+    second: hammer-smash_22
+  - first:
+      213: -3121322481455596036
+    second: hammer-smash_23
+  - first:
+      213: -7250575721200383790
+    second: hammer-smash_24
+  - first:
+      213: -2986819488874459402
+    second: hammer-smash_25
+  - first:
+      213: 2243500811087211399
+    second: hammer-smash_26
+  - first:
+      213: 4550345806914456995
+    second: hammer-smash_27
+  - first:
+      213: -62055352085484652
+    second: hammer-smash_28
+  - first:
+      213: 6039144793864528215
+    second: hammer-smash_29
+  - first:
+      213: -673208468640376311
+    second: hammer-smash_30
+  - first:
+      213: -2706031413716264347
+    second: hammer-smash_31
+  - first:
+      213: 91368610674633109
+    second: hammer-smash_32
+  - first:
+      213: 2900290925816558084
+    second: hammer-smash_33
+  - first:
+      213: 6563948113391510871
+    second: hammer-smash_34
+  - first:
+      213: 619154690490368182
+    second: hammer-smash_35
+  - first:
+      213: 2403121551259947912
+    second: hammer-smash_36
+  - first:
+      213: -6918707016395411233
+    second: hammer-smash_37
+  - first:
+      213: -512712428980663550
+    second: hammer-smash_38
+  - first:
+      213: -4959864935867692802
+    second: hammer-smash_39
+  - first:
+      213: -3224554177292363026
+    second: hammer-smash_40
+  - first:
+      213: 6406411307795353056
+    second: hammer-smash_41
+  - first:
+      213: 3226858120583366627
+    second: hammer-smash_42
+  - first:
+      213: 1464706693642475482
+    second: hammer-smash_43
+  - first:
+      213: -4378034106839142967
+    second: hammer-smash_44
+  - first:
+      213: -5275533528152275239
+    second: hammer-smash_45
+  - first:
+      213: 6402765863073302085
+    second: hammer-smash_46
+  - first:
+      213: -3192669970163574314
+    second: hammer-smash_47
+  - first:
+      213: 7242305653798635256
+    second: hammer-smash_48
+  - first:
+      213: -498368222599934904
+    second: hammer-smash_49
+  - first:
+      213: 6347389810891369642
+    second: hammer-smash_50
+  - first:
+      213: 8648949692665752287
+    second: hammer-smash_51
+  - first:
+      213: -7978425085065872324
+    second: hammer-smash_52
+  - first:
+      213: 6309823457233999136
+    second: hammer-smash_53
+  - first:
+      213: -6054760237620003942
+    second: hammer-smash_54
+  - first:
+      213: 4273291081259228534
+    second: hammer-smash_55
+  - first:
+      213: -4901547817254333402
+    second: hammer-smash_56
+  - first:
+      213: 7564571498267801011
+    second: hammer-smash_57
+  - first:
+      213: -7971296127104491830
+    second: hammer-smash_58
+  - first:
+      213: -6568723956168272290
+    second: hammer-smash_59
+  - first:
+      213: 6560910286904360846
+    second: hammer-smash_60
+  - first:
+      213: -7131142197770399939
+    second: hammer-smash_61
+  - first:
+      213: 7597152503098973778
+    second: hammer-smash_62
+  - first:
+      213: -8770083773489967768
+    second: hammer-smash_63
+  - first:
+      213: 1436797905821673368
+    second: hammer-smash_64
+  - first:
+      213: -4640802833211634120
+    second: hammer-smash_65
+  - first:
+      213: 5181173078562985947
+    second: hammer-smash_66
+  - first:
+      213: -1206908223274423025
+    second: hammer-smash_67
+  - first:
+      213: -8479931263743259106
+    second: hammer-smash_68
+  - first:
+      213: 8018220687707293133
+    second: hammer-smash_69
+  - first:
+      213: 2649828867795511794
+    second: hammer-smash_70
+  - first:
+      213: -3195478153549405183
+    second: hammer-smash_71
+  - first:
+      213: 6937332771189363562
+    second: hammer-smash_72
+  - first:
+      213: 6381790000584556456
+    second: hammer-smash_73
+  - first:
+      213: 1442026418664150718
+    second: hammer-smash_74
+  - first:
+      213: 610802224636260542
+    second: hammer-smash_75
+  - first:
+      213: 2106127621572777314
+    second: hammer-smash_76
+  - first:
+      213: 7370220406451074231
+    second: hammer-smash_77
+  - first:
+      213: -5409951874509897944
+    second: hammer-smash_78
+  - first:
+      213: 1176663416588051557
+    second: hammer-smash_79
+  - first:
+      213: 3484437624448891382
+    second: hammer-smash_80
+  - first:
+      213: 4238374905582400637
+    second: hammer-smash_81
+  - first:
+      213: 5330417018063824335
+    second: hammer-smash_82
+  - first:
+      213: -6947219191859167606
+    second: hammer-smash_83
+  - first:
+      213: 5667302272934790544
+    second: hammer-smash_84
+  - first:
+      213: -587919993674926692
+    second: hammer-smash_85
+  - first:
+      213: -8848091945632913395
+    second: hammer-smash_86
+  - first:
+      213: -1227358344953241553
+    second: hammer-smash_87
+  - first:
+      213: 2905809645187194213
+    second: hammer-smash_88
+  - first:
+      213: -2754833888899525552
+    second: hammer-smash_89
+  - first:
+      213: -2230932024199454990
+    second: hammer-smash_90
+  - first:
+      213: 6789826096299679138
+    second: hammer-smash_91
+  - first:
+      213: -1060321245138049265
+    second: hammer-smash_92
+  - first:
+      213: 4606168755506469757
+    second: hammer-smash_93
+  - first:
+      213: -1423996446352188804
+    second: hammer-smash_94
+  - first:
+      213: -7053611287047893498
+    second: hammer-smash_95
+  - first:
+      213: -890235312107695491
+    second: hammer-smash_96
+  - first:
+      213: 6079237129390154327
+    second: hammer-smash_97
+  - first:
+      213: -8156874103728463477
+    second: hammer-smash_98
+  - first:
+      213: -7708871302223497465
+    second: hammer-smash_99
+  - first:
+      213: 1395796256668814199
+    second: hammer-smash_100
+  - first:
+      213: -6218842290850245758
+    second: hammer-smash_101
+  - first:
+      213: 2573953801963390010
+    second: hammer-smash_102
+  - first:
+      213: 4849586223201942036
+    second: hammer-smash_103
+  - first:
+      213: 464170769215970990
+    second: hammer-smash_104
+  - first:
+      213: 8388560819267491047
+    second: hammer-smash_105
+  - first:
+      213: 3442061334275329658
+    second: hammer-smash_106
+  - first:
+      213: -5910161017545470559
+    second: hammer-smash_107
+  - first:
+      213: -8750166822031529059
+    second: hammer-smash_108
+  - first:
+      213: 4344800493596110683
+    second: hammer-smash_109
+  - first:
+      213: -4749864937726071795
+    second: hammer-smash_110
+  - first:
+      213: -9123772100579798420
+    second: hammer-smash_111
+  - first:
+      213: 4465671099822299416
+    second: hammer-smash_112
+  - first:
+      213: -3303230839723488264
+    second: hammer-smash_113
+  - first:
+      213: -2220646625559848700
+    second: hammer-smash_114
+  - first:
+      213: -9078643746474637480
+    second: hammer-smash_115
+  - first:
+      213: 2663788797684254315
+    second: hammer-smash_116
+  - first:
+      213: 1718867173697348234
+    second: hammer-smash_117
+  - first:
+      213: -5163816304610189830
+    second: hammer-smash_118
+  - first:
+      213: -1065467269545839659
+    second: hammer-smash_119
+  - first:
+      213: 4952605565746815600
+    second: hammer-smash_120
+  - first:
+      213: -4686900301292593058
+    second: hammer-smash_121
+  - first:
+      213: -7139923869427554982
+    second: hammer-smash_122
+  - first:
+      213: -5050534442144015629
+    second: hammer-smash_123
+  - first:
+      213: -3924761869682821261
+    second: hammer-smash_124
+  - first:
+      213: 2103007244977065489
+    second: hammer-smash_125
+  - first:
+      213: 5906191818135480957
+    second: hammer-smash_126
+  - first:
+      213: 7978553697035235903
+    second: hammer-smash_127
+  - first:
+      213: -8907380419975886260
+    second: hammer-smash_128
+  - first:
+      213: -4881873553158062096
+    second: hammer-smash_129
+  - first:
+      213: -4434576037931412884
+    second: hammer-smash_130
+  - first:
+      213: 4575271592545680929
+    second: hammer-smash_131
+  - first:
+      213: -4407279642974939881
+    second: hammer-smash_132
+  - first:
+      213: 4899925033753691478
+    second: hammer-smash_133
+  - first:
+      213: 1107862368610766025
+    second: hammer-smash_134
+  - first:
+      213: -5245897729606222489
+    second: hammer-smash_135
+  - first:
+      213: -3715697254957677880
+    second: hammer-smash_136
+  - first:
+      213: -987075029538232739
+    second: hammer-smash_137
+  - first:
+      213: -6810314016975801651
+    second: hammer-smash_138
+  - first:
+      213: 2094320557012810317
+    second: hammer-smash_139
+  - first:
+      213: 4787395979581987344
+    second: hammer-smash_140
+  - first:
+      213: -4234367922008767045
+    second: hammer-smash_141
+  - first:
+      213: -83153793832553176
+    second: hammer-smash_142
+  - first:
+      213: -413999015719920613
+    second: hammer-smash_143
+  - first:
+      213: -1520047719563319328
+    second: hammer-smash_144
+  - first:
+      213: 7902048468355098648
+    second: hammer-smash_145
+  - first:
+      213: 5969611235156653101
+    second: hammer-smash_146
+  - first:
+      213: 910250502475692162
+    second: hammer-smash_147
+  - first:
+      213: -3528484028297913263
+    second: melee_hammer-smash_000
+  - first:
+      213: 8570017313613969703
+    second: melee_hammer-smash_001
+  - first:
+      213: -4697103379595919357
+    second: melee_hammer-smash_002
+  - first:
+      213: 7515054448895579613
+    second: melee_hammer-smash_003
+  - first:
+      213: -2429402640574490175
+    second: melee_hammer-smash_004
+  - first:
+      213: -7492996633716631572
+    second: melee_hammer-smash_005
+  - first:
+      213: -9112141369974019349
+    second: melee_hammer-smash_006
+  - first:
+      213: -5128493241776031330
+    second: melee_hammer-smash_007
+  - first:
+      213: 4086378006857381052
+    second: melee_hammer-smash_008
+  - first:
+      213: 9050846267596088734
+    second: melee_hammer-smash_009
+  - first:
+      213: 7136640038904096412
+    second: melee_hammer-smash_010
+  - first:
+      213: 4810565993044862850
+    second: melee_hammer-smash_011
+  - first:
+      213: 3339107517369082755
+    second: melee_hammer-smash_012
+  - first:
+      213: 1518279143756812691
+    second: melee_hammer-smash_013
+  - first:
+      213: 6756156359839252899
+    second: melee_hammer-smash_014
+  - first:
+      213: -3450258104326876012
+    second: melee_hammer-smash_015
+  - first:
+      213: -7263652157988381906
+    second: melee_hammer-smash_016
+  - first:
+      213: 8509918987943617702
+    second: melee_hammer-smash_017
+  - first:
+      213: 3273661732900823674
+    second: melee_hammer-smash_018
+  - first:
+      213: 8186585900363596962
+    second: melee_hammer-smash_019
+  - first:
+      213: -7528091021788439283
+    second: melee_hammer-smash_020
+  - first:
+      213: 6130527619559467767
+    second: melee_hammer-smash_021
+  - first:
+      213: 7180900212862964770
+    second: melee_hammer-smash_022
+  - first:
+      213: 6744655667135836858
+    second: melee_hammer-smash_023
+  - first:
+      213: -1154008286200367922
+    second: melee_hammer-smash_024
+  - first:
+      213: 2456739930603166815
+    second: melee_hammer-smash_025
+  - first:
+      213: -7791914822320478973
+    second: melee_hammer-smash_026
+  - first:
+      213: -8509374754995677018
+    second: melee_hammer-smash_027
+  - first:
+      213: 6441812419927795753
+    second: melee_hammer-smash_028
+  - first:
+      213: -1854894689398900016
+    second: melee_hammer-smash_029
+  - first:
+      213: 149030830233639614
+    second: melee_hammer-smash_030
+  - first:
+      213: -3831719660777983907
+    second: melee_hammer-smash_031
+  - first:
+      213: 6176212179495009567
+    second: melee_hammer-smash_032
+  - first:
+      213: -1502443960028766101
+    second: melee_hammer-smash_033
+  - first:
+      213: -6807162513258356142
+    second: melee_hammer-smash_034
+  - first:
+      213: -4453499075948182265
+    second: melee_hammer-smash_035
+  - first:
+      213: -7502780937847274988
+    second: melee_hammer-smash_036
+  - first:
+      213: 5860233700190409782
+    second: melee_hammer-smash_037
+  - first:
+      213: -1269814469117573283
+    second: melee_hammer-smash_038
+  - first:
+      213: -4840350497893786978
+    second: melee_hammer-smash_039
+  - first:
+      213: -3696153722964525592
+    second: melee_hammer-smash_040
+  - first:
+      213: -3227776408676207315
+    second: melee_hammer-smash_041
+  - first:
+      213: -3260812662885550599
+    second: melee_hammer-smash_042
+  - first:
+      213: 4293187563776564881
+    second: melee_hammer-smash_043
+  - first:
+      213: -3533509638983285214
+    second: melee_hammer-smash_044
+  - first:
+      213: 2186131279586835933
+    second: melee_hammer-smash_045
+  - first:
+      213: -1361975756221522610
+    second: melee_hammer-smash_046
+  - first:
+      213: -952440603919590772
+    second: melee_hammer-smash_047
+  - first:
+      213: -8486848153126145621
+    second: melee_hammer-smash_048
+  - first:
+      213: -3936064239696900213
+    second: melee_hammer-smash_049
+  - first:
+      213: -7939093194358378858
+    second: melee_hammer-smash_050
+  - first:
+      213: 4631213881054006078
+    second: melee_hammer-smash_051
+  - first:
+      213: -4083048991899098578
+    second: melee_hammer-smash_052
+  - first:
+      213: -2059194601899368009
+    second: melee_hammer-smash_053
+  - first:
+      213: 879014776355897227
+    second: melee_hammer-smash_054
+  - first:
+      213: 5319520152523719683
+    second: melee_hammer-smash_055
+  - first:
+      213: 784095125176404177
+    second: melee_hammer-smash_056
+  - first:
+      213: 3541873905504449920
+    second: melee_hammer-smash_057
+  - first:
+      213: 8336940912449226098
+    second: melee_hammer-smash_058
+  - first:
+      213: 3127935823981964477
+    second: melee_hammer-smash_059
+  - first:
+      213: 282862850643760114
+    second: melee_hammer-smash_060
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: melee_hammer-smash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cd9a1987e480fc0800000000000000
+      internalID: -3528484028297913263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72978e04751dee670800000000000000
+      internalID: 8570017313613969703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30006e1dc5980deb0800000000000000
+      internalID: -4697103379595919357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5d32e6436da4860800000000000000
+      internalID: 7515054448895579613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c959208b27094ed0800000000000000
+      internalID: -2429402640574490175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce75f10e247830890800000000000000
+      internalID: -7492996633716631572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaae83c3bb2b8180800000000000000
+      internalID: -9112141369974019349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_007
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99b2fa819ee3d8b0800000000000000
+      internalID: -5128493241776031330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_008
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4f3bc852bb5b830800000000000000
+      internalID: 4086378006857381052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_009
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e952cb81ab01b9d70800000000000000
+      internalID: 9050846267596088734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_010
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9665b8cd407a0360800000000000000
+      internalID: 7136640038904096412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_011
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2876300884092c240800000000000000
+      internalID: 4810565993044862850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383ee9f7894e65e20800000000000000
+      internalID: 3339107517369082755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391528946d2021510800000000000000
+      internalID: 1518279143756812691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a10733e960b2cd50800000000000000
+      internalID: 6756156359839252899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4941f2cc8883e10d0800000000000000
+      internalID: -3450258104326876012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_016
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b5a17c8d2523b90800000000000000
+      internalID: -7263652157988381906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_017
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a42bb76b3e491670800000000000000
+      internalID: 8509918987943617702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72e75060026e6d20800000000000000
+      internalID: 3273661732900823674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_019
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4c46280889c9170800000000000000
+      internalID: 8186585900363596962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_020
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d1e79e919d68790800000000000000
+      internalID: -7528091021788439283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_021
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa20999362041550800000000000000
+      internalID: 6130527619559467767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_022
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224593392bea7a360800000000000000
+      internalID: 7180900212862964770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_023
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2f4f33894d99d50800000000000000
+      internalID: 6744655667135836858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec47b21f3932cffe0800000000000000
+      internalID: -1154008286200367922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_025
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c9e1553f7181220800000000000000
+      internalID: 2456739930603166815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_026
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305ac7f90ce8dd390800000000000000
+      internalID: -7791914822320478973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_027
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a85ec3beb0a8e980800000000000000
+      internalID: -8509374754995677018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_028
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928ee77044ae56950800000000000000
+      internalID: 6441812419927795753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_029
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dabe9e8b171246e0800000000000000
+      internalID: -1854894689398900016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba58a020c6711200800000000000000
+      internalID: 149030830233639614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_031
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50b274154ff2dac0800000000000000
+      internalID: -3831719660777983907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_032
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dbd38114056b550800000000000000
+      internalID: 6176212179495009567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_033
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60ed8bbd2f362be0800000000000000
+      internalID: -1502443960028766101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_034
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25261e492c91881a0800000000000000
+      internalID: -6807162513258356142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_035
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7050492af2ef132c0800000000000000
+      internalID: -4453499075948182265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4128a0c0d74c0e790800000000000000
+      internalID: -7502780937847274988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_037
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6345f90608bb35150800000000000000
+      internalID: 5860233700190409782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_038
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d578895d776b06ee0800000000000000
+      internalID: -1269814469117573283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_039
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ad7a01ede93dcb0800000000000000
+      internalID: -4840350497893786978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_040
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed3673a5cf94bcc0800000000000000
+      internalID: -3696153722964525592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_041
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25f7723572a433d0800000000000000
+      internalID: -3227776408676207315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f57c9dd8244fb2d0800000000000000
+      internalID: -3260812662885550599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ed60dc757749b30800000000000000
+      internalID: 4293187563776564881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2268bf564b376fec0800000000000000
+      internalID: -3533509638983285214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddb420f0d2b65e10800000000000000
+      internalID: 2186131279586835933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dd8b9044a491de0800000000000000
+      internalID: -1361975756221522610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ad6b5215048c2f0800000000000000
+      internalID: -952440603919590772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba17c3ae198a83a80800000000000000
+      internalID: -8486848153126145621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_049
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f8fbb9d6a4069c0800000000000000
+      internalID: -3936064239696900213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_050
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e2c878dcca2d190800000000000000
+      internalID: -7939093194358378858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b0513dc70654040800000000000000
+      internalID: 4631213881054006078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_052
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22665523981657c0800000000000000
+      internalID: -4083048991899098578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_053
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1e26e6b654c63e0800000000000000
+      internalID: -2059194601899368009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f33092843e23c00800000000000000
+      internalID: 879014776355897227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_055
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30445ba056bb2d940800000000000000
+      internalID: 5319520152523719683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_056
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8414eac5aa1ea00800000000000000
+      internalID: 784095125176404177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_057
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08571d82d83472130800000000000000
+      internalID: 3541873905504449920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_058
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27505ffb693c2b370800000000000000
+      internalID: 8336940912449226098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_059
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbce9a43f09a86b20800000000000000
+      internalID: 3127935823981964477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_hammer-smash_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f396c4934eece300800000000000000
+      internalID: 282862850643760114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hammer-smash_0: -952104008313841708
+      hammer-smash_1: -6662958556995863277
+      hammer-smash_10: -3325953154028225831
+      hammer-smash_100: 1395796256668814199
+      hammer-smash_101: -6218842290850245758
+      hammer-smash_102: 2573953801963390010
+      hammer-smash_103: 4849586223201942036
+      hammer-smash_104: 464170769215970990
+      hammer-smash_105: 8388560819267491047
+      hammer-smash_106: 3442061334275329658
+      hammer-smash_107: -5910161017545470559
+      hammer-smash_108: -8750166822031529059
+      hammer-smash_109: 4344800493596110683
+      hammer-smash_11: -7899625885913624325
+      hammer-smash_110: -4749864937726071795
+      hammer-smash_111: -9123772100579798420
+      hammer-smash_112: 4465671099822299416
+      hammer-smash_113: -3303230839723488264
+      hammer-smash_114: -2220646625559848700
+      hammer-smash_115: -9078643746474637480
+      hammer-smash_116: 2663788797684254315
+      hammer-smash_117: 1718867173697348234
+      hammer-smash_118: -5163816304610189830
+      hammer-smash_119: -1065467269545839659
+      hammer-smash_12: 8630738051397391530
+      hammer-smash_120: 4952605565746815600
+      hammer-smash_121: -4686900301292593058
+      hammer-smash_122: -7139923869427554982
+      hammer-smash_123: -5050534442144015629
+      hammer-smash_124: -3924761869682821261
+      hammer-smash_125: 2103007244977065489
+      hammer-smash_126: 5906191818135480957
+      hammer-smash_127: 7978553697035235903
+      hammer-smash_128: -8907380419975886260
+      hammer-smash_129: -4881873553158062096
+      hammer-smash_13: -5905449956380325351
+      hammer-smash_130: -4434576037931412884
+      hammer-smash_131: 4575271592545680929
+      hammer-smash_132: -4407279642974939881
+      hammer-smash_133: 4899925033753691478
+      hammer-smash_134: 1107862368610766025
+      hammer-smash_135: -5245897729606222489
+      hammer-smash_136: -3715697254957677880
+      hammer-smash_137: -987075029538232739
+      hammer-smash_138: -6810314016975801651
+      hammer-smash_139: 2094320557012810317
+      hammer-smash_14: -6618263799069228416
+      hammer-smash_140: 4787395979581987344
+      hammer-smash_141: -4234367922008767045
+      hammer-smash_142: -83153793832553176
+      hammer-smash_143: -413999015719920613
+      hammer-smash_144: -1520047719563319328
+      hammer-smash_145: 7902048468355098648
+      hammer-smash_146: 5969611235156653101
+      hammer-smash_147: 910250502475692162
+      hammer-smash_15: -565509112712917428
+      hammer-smash_16: -1708879479202008830
+      hammer-smash_17: -6301819628941473286
+      hammer-smash_18: 2626531574416551199
+      hammer-smash_19: 7374688919387765562
+      hammer-smash_2: 9151424154147782213
+      hammer-smash_20: -1384040055126497431
+      hammer-smash_21: -7256775697679032022
+      hammer-smash_22: -4541925799585562884
+      hammer-smash_23: -3121322481455596036
+      hammer-smash_24: -7250575721200383790
+      hammer-smash_25: -2986819488874459402
+      hammer-smash_26: 2243500811087211399
+      hammer-smash_27: 4550345806914456995
+      hammer-smash_28: -62055352085484652
+      hammer-smash_29: 6039144793864528215
+      hammer-smash_3: 3568013630773658706
+      hammer-smash_30: -673208468640376311
+      hammer-smash_31: -2706031413716264347
+      hammer-smash_32: 91368610674633109
+      hammer-smash_33: 2900290925816558084
+      hammer-smash_34: 6563948113391510871
+      hammer-smash_35: 619154690490368182
+      hammer-smash_36: 2403121551259947912
+      hammer-smash_37: -6918707016395411233
+      hammer-smash_38: -512712428980663550
+      hammer-smash_39: -4959864935867692802
+      hammer-smash_4: 6625241845798581201
+      hammer-smash_40: -3224554177292363026
+      hammer-smash_41: 6406411307795353056
+      hammer-smash_42: 3226858120583366627
+      hammer-smash_43: 1464706693642475482
+      hammer-smash_44: -4378034106839142967
+      hammer-smash_45: -5275533528152275239
+      hammer-smash_46: 6402765863073302085
+      hammer-smash_47: -3192669970163574314
+      hammer-smash_48: 7242305653798635256
+      hammer-smash_49: -498368222599934904
+      hammer-smash_5: 3094985648380134031
+      hammer-smash_50: 6347389810891369642
+      hammer-smash_51: 8648949692665752287
+      hammer-smash_52: -7978425085065872324
+      hammer-smash_53: 6309823457233999136
+      hammer-smash_54: -6054760237620003942
+      hammer-smash_55: 4273291081259228534
+      hammer-smash_56: -4901547817254333402
+      hammer-smash_57: 7564571498267801011
+      hammer-smash_58: -7971296127104491830
+      hammer-smash_59: -6568723956168272290
+      hammer-smash_6: 7730693564023894637
+      hammer-smash_60: 6560910286904360846
+      hammer-smash_61: -7131142197770399939
+      hammer-smash_62: 7597152503098973778
+      hammer-smash_63: -8770083773489967768
+      hammer-smash_64: 1436797905821673368
+      hammer-smash_65: -4640802833211634120
+      hammer-smash_66: 5181173078562985947
+      hammer-smash_67: -1206908223274423025
+      hammer-smash_68: -8479931263743259106
+      hammer-smash_69: 8018220687707293133
+      hammer-smash_7: 602656002417051610
+      hammer-smash_70: 2649828867795511794
+      hammer-smash_71: -3195478153549405183
+      hammer-smash_72: 6937332771189363562
+      hammer-smash_73: 6381790000584556456
+      hammer-smash_74: 1442026418664150718
+      hammer-smash_75: 610802224636260542
+      hammer-smash_76: 2106127621572777314
+      hammer-smash_77: 7370220406451074231
+      hammer-smash_78: -5409951874509897944
+      hammer-smash_79: 1176663416588051557
+      hammer-smash_8: -2276009500988801062
+      hammer-smash_80: 3484437624448891382
+      hammer-smash_81: 4238374905582400637
+      hammer-smash_82: 5330417018063824335
+      hammer-smash_83: -6947219191859167606
+      hammer-smash_84: 5667302272934790544
+      hammer-smash_85: -587919993674926692
+      hammer-smash_86: -8848091945632913395
+      hammer-smash_87: -1227358344953241553
+      hammer-smash_88: 2905809645187194213
+      hammer-smash_89: -2754833888899525552
+      hammer-smash_9: -4019949651614498742
+      hammer-smash_90: -2230932024199454990
+      hammer-smash_91: 6789826096299679138
+      hammer-smash_92: -1060321245138049265
+      hammer-smash_93: 4606168755506469757
+      hammer-smash_94: -1423996446352188804
+      hammer-smash_95: -7053611287047893498
+      hammer-smash_96: -890235312107695491
+      hammer-smash_97: 6079237129390154327
+      hammer-smash_98: -8156874103728463477
+      hammer-smash_99: -7708871302223497465
+      melee_hammer-smash_000: -3528484028297913263
+      melee_hammer-smash_001: 8570017313613969703
+      melee_hammer-smash_002: -4697103379595919357
+      melee_hammer-smash_003: 7515054448895579613
+      melee_hammer-smash_004: -2429402640574490175
+      melee_hammer-smash_005: -7492996633716631572
+      melee_hammer-smash_006: -9112141369974019349
+      melee_hammer-smash_007: -5128493241776031330
+      melee_hammer-smash_008: 4086378006857381052
+      melee_hammer-smash_009: 9050846267596088734
+      melee_hammer-smash_010: 7136640038904096412
+      melee_hammer-smash_011: 4810565993044862850
+      melee_hammer-smash_012: 3339107517369082755
+      melee_hammer-smash_013: 1518279143756812691
+      melee_hammer-smash_014: 6756156359839252899
+      melee_hammer-smash_015: -3450258104326876012
+      melee_hammer-smash_016: -7263652157988381906
+      melee_hammer-smash_017: 8509918987943617702
+      melee_hammer-smash_018: 3273661732900823674
+      melee_hammer-smash_019: 8186585900363596962
+      melee_hammer-smash_020: -7528091021788439283
+      melee_hammer-smash_021: 6130527619559467767
+      melee_hammer-smash_022: 7180900212862964770
+      melee_hammer-smash_023: 6744655667135836858
+      melee_hammer-smash_024: -1154008286200367922
+      melee_hammer-smash_025: 2456739930603166815
+      melee_hammer-smash_026: -7791914822320478973
+      melee_hammer-smash_027: -8509374754995677018
+      melee_hammer-smash_028: 6441812419927795753
+      melee_hammer-smash_029: -1854894689398900016
+      melee_hammer-smash_030: 149030830233639614
+      melee_hammer-smash_031: -3831719660777983907
+      melee_hammer-smash_032: 6176212179495009567
+      melee_hammer-smash_033: -1502443960028766101
+      melee_hammer-smash_034: -6807162513258356142
+      melee_hammer-smash_035: -4453499075948182265
+      melee_hammer-smash_036: -7502780937847274988
+      melee_hammer-smash_037: 5860233700190409782
+      melee_hammer-smash_038: -1269814469117573283
+      melee_hammer-smash_039: -4840350497893786978
+      melee_hammer-smash_040: -3696153722964525592
+      melee_hammer-smash_041: -3227776408676207315
+      melee_hammer-smash_042: -3260812662885550599
+      melee_hammer-smash_043: 4293187563776564881
+      melee_hammer-smash_044: -3533509638983285214
+      melee_hammer-smash_045: 2186131279586835933
+      melee_hammer-smash_046: -1361975756221522610
+      melee_hammer-smash_047: -952440603919590772
+      melee_hammer-smash_048: -8486848153126145621
+      melee_hammer-smash_049: -3936064239696900213
+      melee_hammer-smash_050: -7939093194358378858
+      melee_hammer-smash_051: 4631213881054006078
+      melee_hammer-smash_052: -4083048991899098578
+      melee_hammer-smash_053: -2059194601899368009
+      melee_hammer-smash_054: 879014776355897227
+      melee_hammer-smash_055: 5319520152523719683
+      melee_hammer-smash_056: 784095125176404177
+      melee_hammer-smash_057: 3541873905504449920
+      melee_hammer-smash_058: 8336940912449226098
+      melee_hammer-smash_059: 3127935823981964477
+      melee_hammer-smash_060: 282862850643760114
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

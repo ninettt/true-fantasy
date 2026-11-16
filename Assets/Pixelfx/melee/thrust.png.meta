@@ -1,0 +1,1072 @@
+fileFormatVersion: 2
+guid: 7b5edaaca09e9d8458bd9ff1ce2cd6ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6024834609794013129
+    second: thrust_0
+  - first:
+      213: 842935541475254895
+    second: thrust_1
+  - first:
+      213: -1500890808946319869
+    second: thrust_2
+  - first:
+      213: -8776900218254125438
+    second: thrust_3
+  - first:
+      213: -7743025233815364557
+    second: thrust_4
+  - first:
+      213: -5274923518125664051
+    second: thrust_5
+  - first:
+      213: -3653835692655616969
+    second: thrust_6
+  - first:
+      213: 847603136818878844
+    second: thrust_7
+  - first:
+      213: 3915201478215544234
+    second: thrust_8
+  - first:
+      213: 6503953365219666222
+    second: thrust_9
+  - first:
+      213: 8619093209050915832
+    second: thrust_10
+  - first:
+      213: 6091729292899121584
+    second: thrust_11
+  - first:
+      213: 8138761284509775087
+    second: thrust_12
+  - first:
+      213: 1044244476953785180
+    second: thrust_13
+  - first:
+      213: -2701374599998122806
+    second: thrust_14
+  - first:
+      213: -3000237758432340626
+    second: thrust_15
+  - first:
+      213: 1306634325229355613
+    second: thrust_16
+  - first:
+      213: -8365760928736721436
+    second: thrust_17
+  - first:
+      213: -5762834701889743255
+    second: thrust_18
+  - first:
+      213: 8160629940614707108
+    second: thrust_19
+  - first:
+      213: 1060689356783593651
+    second: thrust_20
+  - first:
+      213: -2533954904959675739
+    second: thrust_21
+  - first:
+      213: -5708767402680537251
+    second: thrust_22
+  - first:
+      213: 5950423598683987459
+    second: thrust_23
+  - first:
+      213: -1223559618023075008
+    second: thrust_24
+  - first:
+      213: 7397050380192539624
+    second: thrust_25
+  - first:
+      213: 4851412910256607684
+    second: thrust_26
+  - first:
+      213: 7347298963767462788
+    second: thrust_27
+  - first:
+      213: 122844913587908118
+    second: thrust_28
+  - first:
+      213: -98597257551966918
+    second: thrust_29
+  - first:
+      213: -3280891658003242529
+    second: thrust_30
+  - first:
+      213: 6794031663104073358
+    second: thrust_31
+  - first:
+      213: -3888074447357534224
+    second: thrust_32
+  - first:
+      213: 5658096076893948764
+    second: thrust_33
+  - first:
+      213: 6565323999450237208
+    second: thrust_34
+  - first:
+      213: 7543996856600301481
+    second: thrust_35
+  - first:
+      213: -1511323240559143343
+    second: thrust_36
+  - first:
+      213: -4549965562891760302
+    second: thrust_37
+  - first:
+      213: -8066685251959685862
+    second: thrust_38
+  - first:
+      213: -8404935456413207190
+    second: thrust_39
+  - first:
+      213: -7659898269329344209
+    second: thrust_40
+  - first:
+      213: 4733969268878756080
+    second: thrust_41
+  - first:
+      213: -8070603794291194998
+    second: thrust_42
+  - first:
+      213: -2547810519974937597
+    second: thrust_43
+  - first:
+      213: -3776592986175155837
+    second: thrust_44
+  - first:
+      213: 4539043557552627024
+    second: thrust_45
+  - first:
+      213: 5421414914304051318
+    second: thrust_46
+  - first:
+      213: -2283410629420607134
+    second: thrust_47
+  - first:
+      213: -4040480334172293201
+    second: thrust_48
+  - first:
+      213: -8293638461120326624
+    second: thrust_49
+  - first:
+      213: -8746063822686629001
+    second: thrust_50
+  - first:
+      213: -9145497489188667369
+    second: thrust_51
+  - first:
+      213: -8455557050873483015
+    second: thrust_52
+  - first:
+      213: -2298692030818217123
+    second: thrust_53
+  - first:
+      213: 2576894645286348928
+    second: thrust_54
+  - first:
+      213: 1789358663875414095
+    second: thrust_55
+  - first:
+      213: -617368453379087259
+    second: thrust_56
+  - first:
+      213: 7070312731224437256
+    second: thrust_57
+  - first:
+      213: -4363268783363460337
+    second: thrust_58
+  - first:
+      213: -302934453914949798
+    second: thrust_59
+  - first:
+      213: 7317110576019825801
+    second: thrust_60
+  - first:
+      213: 5181579765023246759
+    second: thrust_61
+  - first:
+      213: -1452164211658979080
+    second: thrust_62
+  - first:
+      213: 5595626871382452820
+    second: thrust_63
+  - first:
+      213: 3914281741034424811
+    second: thrust_64
+  - first:
+      213: -6163975386906171970
+    second: thrust_65
+  - first:
+      213: -8280641001507939289
+    second: thrust_66
+  - first:
+      213: 1496275169966955954
+    second: thrust_67
+  - first:
+      213: 2117146283152557205
+    second: thrust_68
+  - first:
+      213: 161153417498188491
+    second: thrust_69
+  - first:
+      213: -4723173441289430557
+    second: thrust_70
+  - first:
+      213: 5762712603810313921
+    second: thrust_71
+  - first:
+      213: 543020369196281478
+    second: thrust_72
+  - first:
+      213: 5679872050431053222
+    second: thrust_73
+  - first:
+      213: 7173939605560484299
+    second: thrust_74
+  - first:
+      213: -8946389766389472312
+    second: thrust_75
+  - first:
+      213: -567358457954430884
+    second: thrust_76
+  - first:
+      213: -7945860407363090163
+    second: thrust_77
+  - first:
+      213: -4696347769254861663
+    second: thrust_78
+  - first:
+      213: -4391495834677224853
+    second: melee_thrust_000
+  - first:
+      213: 6727549437170820376
+    second: melee_thrust_001
+  - first:
+      213: 2316716692477743943
+    second: melee_thrust_002
+  - first:
+      213: 3877742158641854055
+    second: melee_thrust_003
+  - first:
+      213: -5301129055191267644
+    second: melee_thrust_004
+  - first:
+      213: -4991162111328698355
+    second: melee_thrust_005
+  - first:
+      213: -8298168091173924809
+    second: melee_thrust_006
+  - first:
+      213: 6437846511780905306
+    second: melee_thrust_007
+  - first:
+      213: -8816971055175515636
+    second: melee_thrust_008
+  - first:
+      213: -8697382346583797874
+    second: melee_thrust_009
+  - first:
+      213: 8055581033331978689
+    second: melee_thrust_010
+  - first:
+      213: -6293175084542772587
+    second: melee_thrust_011
+  - first:
+      213: 4704967497724451947
+    second: melee_thrust_012
+  - first:
+      213: 84032820761670944
+    second: melee_thrust_013
+  - first:
+      213: -1712373272053095793
+    second: melee_thrust_014
+  - first:
+      213: -6863013974474899365
+    second: melee_thrust_015
+  - first:
+      213: 1388865095778953702
+    second: melee_thrust_016
+  - first:
+      213: -3291181564693582338
+    second: melee_thrust_017
+  - first:
+      213: -234086785252380943
+    second: melee_thrust_018
+  - first:
+      213: -7122948408221188054
+    second: melee_thrust_019
+  - first:
+      213: -8651347659750048011
+    second: melee_thrust_020
+  - first:
+      213: 7625867359866680892
+    second: melee_thrust_021
+  - first:
+      213: -9121425974435418740
+    second: melee_thrust_022
+  - first:
+      213: 5492772602616162482
+    second: melee_thrust_023
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: melee_thrust_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ad4753ec54e03c0800000000000000
+      internalID: -4391495834677224853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_001
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815227ba19e0d5d50800000000000000
+      internalID: 6727549437170820376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_002
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7439a5cae81a62020800000000000000
+      internalID: 2316716692477743943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_003
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7667768b2f180d530800000000000000
+      internalID: 3877742158641854055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c682dcf53b9e66b0800000000000000
+      internalID: -5301129055191267644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_005
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d004dd90184dbbab0800000000000000
+      internalID: -4991162111328698355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_006
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730d81f261cf6dc80800000000000000
+      internalID: -8298168091173924809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_007
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5140351b43d75950800000000000000
+      internalID: 6437846511780905306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02cc552a83d3a580800000000000000
+      internalID: -8816971055175515636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_009
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f8e1426d0bc4780800000000000000
+      internalID: -8697382346583797874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_010
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1702ff44c2bcf60800000000000000
+      internalID: 8055581033331978689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_011
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a3d707a962aa8a0800000000000000
+      internalID: -6293175084542772587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cdf9dd2076b4140800000000000000
+      internalID: 4704967497724451947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_013
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02539feb76b8a2100800000000000000
+      internalID: 84032820761670944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_014
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82e664e49d6c38e0800000000000000
+      internalID: -1712373272053095793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_015
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50c1eae62da1c0a0800000000000000
+      internalID: -6863013974474899365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9e7d2327d364310800000000000000
+      internalID: 1388865095778953702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_017
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdef19edcf5352d0800000000000000
+      internalID: -3291181564693582338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_018
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe2b6e1f4b50ccf0800000000000000
+      internalID: -234086785252380943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_019
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20ca866924362d90800000000000000
+      internalID: -7122948408221188054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fef038e32d30f780800000000000000
+      internalID: -8651347659750048011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_021
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c367911d5f584d960800000000000000
+      internalID: 7625867359866680892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_022
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d61c4576f2a6180800000000000000
+      internalID: -9121425974435418740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_thrust_023
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b82fe2849f3a3c40800000000000000
+      internalID: 5492772602616162482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      melee_thrust_000: -4391495834677224853
+      melee_thrust_001: 6727549437170820376
+      melee_thrust_002: 2316716692477743943
+      melee_thrust_003: 3877742158641854055
+      melee_thrust_004: -5301129055191267644
+      melee_thrust_005: -4991162111328698355
+      melee_thrust_006: -8298168091173924809
+      melee_thrust_007: 6437846511780905306
+      melee_thrust_008: -8816971055175515636
+      melee_thrust_009: -8697382346583797874
+      melee_thrust_010: 8055581033331978689
+      melee_thrust_011: -6293175084542772587
+      melee_thrust_012: 4704967497724451947
+      melee_thrust_013: 84032820761670944
+      melee_thrust_014: -1712373272053095793
+      melee_thrust_015: -6863013974474899365
+      melee_thrust_016: 1388865095778953702
+      melee_thrust_017: -3291181564693582338
+      melee_thrust_018: -234086785252380943
+      melee_thrust_019: -7122948408221188054
+      melee_thrust_020: -8651347659750048011
+      melee_thrust_021: 7625867359866680892
+      melee_thrust_022: -9121425974435418740
+      melee_thrust_023: 5492772602616162482
+      thrust_0: 6024834609794013129
+      thrust_1: 842935541475254895
+      thrust_10: 8619093209050915832
+      thrust_11: 6091729292899121584
+      thrust_12: 8138761284509775087
+      thrust_13: 1044244476953785180
+      thrust_14: -2701374599998122806
+      thrust_15: -3000237758432340626
+      thrust_16: 1306634325229355613
+      thrust_17: -8365760928736721436
+      thrust_18: -5762834701889743255
+      thrust_19: 8160629940614707108
+      thrust_2: -1500890808946319869
+      thrust_20: 1060689356783593651
+      thrust_21: -2533954904959675739
+      thrust_22: -5708767402680537251
+      thrust_23: 5950423598683987459
+      thrust_24: -1223559618023075008
+      thrust_25: 7397050380192539624
+      thrust_26: 4851412910256607684
+      thrust_27: 7347298963767462788
+      thrust_28: 122844913587908118
+      thrust_29: -98597257551966918
+      thrust_3: -8776900218254125438
+      thrust_30: -3280891658003242529
+      thrust_31: 6794031663104073358
+      thrust_32: -3888074447357534224
+      thrust_33: 5658096076893948764
+      thrust_34: 6565323999450237208
+      thrust_35: 7543996856600301481
+      thrust_36: -1511323240559143343
+      thrust_37: -4549965562891760302
+      thrust_38: -8066685251959685862
+      thrust_39: -8404935456413207190
+      thrust_4: -7743025233815364557
+      thrust_40: -7659898269329344209
+      thrust_41: 4733969268878756080
+      thrust_42: -8070603794291194998
+      thrust_43: -2547810519974937597
+      thrust_44: -3776592986175155837
+      thrust_45: 4539043557552627024
+      thrust_46: 5421414914304051318
+      thrust_47: -2283410629420607134
+      thrust_48: -4040480334172293201
+      thrust_49: -8293638461120326624
+      thrust_5: -5274923518125664051
+      thrust_50: -8746063822686629001
+      thrust_51: -9145497489188667369
+      thrust_52: -8455557050873483015
+      thrust_53: -2298692030818217123
+      thrust_54: 2576894645286348928
+      thrust_55: 1789358663875414095
+      thrust_56: -617368453379087259
+      thrust_57: 7070312731224437256
+      thrust_58: -4363268783363460337
+      thrust_59: -302934453914949798
+      thrust_6: -3653835692655616969
+      thrust_60: 7317110576019825801
+      thrust_61: 5181579765023246759
+      thrust_62: -1452164211658979080
+      thrust_63: 5595626871382452820
+      thrust_64: 3914281741034424811
+      thrust_65: -6163975386906171970
+      thrust_66: -8280641001507939289
+      thrust_67: 1496275169966955954
+      thrust_68: 2117146283152557205
+      thrust_69: 161153417498188491
+      thrust_7: 847603136818878844
+      thrust_70: -4723173441289430557
+      thrust_71: 5762712603810313921
+      thrust_72: 543020369196281478
+      thrust_73: 5679872050431053222
+      thrust_74: 7173939605560484299
+      thrust_75: -8946389766389472312
+      thrust_76: -567358457954430884
+      thrust_77: -7945860407363090163
+      thrust_78: -4696347769254861663
+      thrust_8: 3915201478215544234
+      thrust_9: 6503953365219666222
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,29 +1,66 @@
+# =====================================================================
+# True Fantasy · git 属性
+# 规则顺序有讲究：后面的规则会覆盖前面的，所以 LFS 段放最后。
+# =====================================================================
+
+# 默认：能判定为文本的，仓库里统一存 LF（不要给 * 加 eol=lf，二进制会被误伤）
 * text=auto
 
-# Unity serialized assets: keep them text, do not normalize line endings
-*.unity      text
-*.prefab     text
-*.asset      text
-*.meta       text
-*.mat        text
-*.anim       text
-*.controller text
-*.overrideController text
-*.physicMaterial2D text
-*.physicsMaterial text
-*.shader     text
-*.shadergraph text
+# --- Unity 文本资产：保持文本 + 冲突时用 UnityYAMLMerge 自动合并 ------
+# （merge 驱动要配合 tools/setup-git.ps1 里的 git config 才有用）
+*.unity              text eol=lf merge=unityyamlmerge
+*.prefab             text eol=lf merge=unityyamlmerge
+*.asset              text eol=lf merge=unityyamlmerge
+*.mat                text eol=lf merge=unityyamlmerge
+*.anim               text eol=lf merge=unityyamlmerge
+*.controller         text eol=lf merge=unityyamlmerge
+*.overrideController text eol=lf merge=unityyamlmerge
+*.physicMaterial2D   text eol=lf merge=unityyamlmerge
+*.physicsMaterial    text eol=lf merge=unityyamlmerge
+*.shader             text eol=lf
+*.shadergraph        text eol=lf
+*.meta               text eol=lf
+*.asmdef             text eol=lf
+*.asmref             text eol=lf
+*.cs                 text eol=lf
+*.uxml               text eol=lf
+*.uss                text eol=lf
+*.json               text eol=lf
+*.md                 text eol=lf
+*.txt                text eol=lf
+*.yml                text eol=lf
+*.yaml               text eol=lf
+*.ps1                text eol=lf
 
-# Binary
-*.png        binary
-*.jpg        binary
-*.jpeg       binary
-*.psd        binary
-*.tga        binary
-*.exr        binary
-*.fbx        binary
-*.wav        binary
-*.mp3        binary
-*.ogg        binary
-*.ttf        binary
-*.otf        binary
+# --- 不该进 LFS 的二进制 ------------------------------------------------
+*.dll       binary
+*.so        binary
+*.dylib     binary
+*.exr       binary
+
+# --- Git LFS：大文件 ----------------------------------------------------
+# 真值在 .gitattributes 里，改这里等于改全部；新增类型记得两边同步。
+*.png       filter=lfs diff=lfs merge=lfs -text
+*.jpg       filter=lfs diff=lfs merge=lfs -text
+*.jpeg      filter=lfs diff=lfs merge=lfs -text
+*.tga       filter=lfs diff=lfs merge=lfs -text
+*.gif       filter=lfs diff=lfs merge=lfs -text
+*.bmp       filter=lfs diff=lfs merge=lfs -text
+*.tif       filter=lfs diff=lfs merge=lfs -text
+*.tiff      filter=lfs diff=lfs merge=lfs -text
+*.psd       filter=lfs diff=lfs merge=lfs -text
+*.aseprite  filter=lfs diff=lfs merge=lfs -text
+*.ase       filter=lfs diff=lfs merge=lfs -text
+*.wav       filter=lfs diff=lfs merge=lfs -text
+*.mp3       filter=lfs diff=lfs merge=lfs -text
+*.ogg       filter=lfs diff=lfs merge=lfs -text
+*.flac      filter=lfs diff=lfs merge=lfs -text
+*.fbx       filter=lfs diff=lfs merge=lfs -text
+*.blend     filter=lfs diff=lfs merge=lfs -text
+*.obj       filter=lfs diff=lfs merge=lfs -text
+*.ttf       filter=lfs diff=lfs merge=lfs -text
+*.otf       filter=lfs diff=lfs merge=lfs -text
+*.mp4       filter=lfs diff=lfs merge=lfs -text
+*.mov       filter=lfs diff=lfs merge=lfs -text
+*.zip       filter=lfs diff=lfs merge=lfs -text
+*.unitypackage filter=lfs diff=lfs merge=lfs -text

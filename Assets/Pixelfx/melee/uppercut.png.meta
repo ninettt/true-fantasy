@@ -1,0 +1,1086 @@
+fileFormatVersion: 2
+guid: e815a4191614ccf49a15c3fcb23271f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3059609763556844199
+    second: uppercut_0
+  - first:
+      213: -5029236590022502257
+    second: uppercut_1
+  - first:
+      213: -384415484906886151
+    second: uppercut_2
+  - first:
+      213: -7196614772504596566
+    second: uppercut_3
+  - first:
+      213: -5620748930331980793
+    second: uppercut_4
+  - first:
+      213: -1065705033657583174
+    second: uppercut_5
+  - first:
+      213: -7624818851681457667
+    second: uppercut_6
+  - first:
+      213: -5485582196978709581
+    second: uppercut_7
+  - first:
+      213: 6789594244871920516
+    second: uppercut_8
+  - first:
+      213: 3957213641448945049
+    second: uppercut_9
+  - first:
+      213: -2770037157680167924
+    second: uppercut_10
+  - first:
+      213: -1226474924829297864
+    second: uppercut_11
+  - first:
+      213: 7941619588236057960
+    second: uppercut_12
+  - first:
+      213: 2603593888829920765
+    second: uppercut_13
+  - first:
+      213: -4027971287403064299
+    second: uppercut_14
+  - first:
+      213: 4866715860013430598
+    second: uppercut_15
+  - first:
+      213: -1742492260595701836
+    second: uppercut_16
+  - first:
+      213: -8628081550518263039
+    second: uppercut_17
+  - first:
+      213: 7812440350529641273
+    second: uppercut_18
+  - first:
+      213: 854769480542807375
+    second: uppercut_19
+  - first:
+      213: -2342318327408289650
+    second: uppercut_20
+  - first:
+      213: -3309890646421744242
+    second: uppercut_21
+  - first:
+      213: 971898481686453095
+    second: uppercut_22
+  - first:
+      213: 8637699958405898385
+    second: uppercut_23
+  - first:
+      213: 4955601528526892404
+    second: uppercut_24
+  - first:
+      213: -7142136873899028021
+    second: uppercut_25
+  - first:
+      213: 1223396437860498279
+    second: uppercut_26
+  - first:
+      213: -2647930549930454794
+    second: uppercut_27
+  - first:
+      213: 1204482192850253324
+    second: uppercut_28
+  - first:
+      213: 777091501039056717
+    second: uppercut_29
+  - first:
+      213: -8857442043724427425
+    second: uppercut_30
+  - first:
+      213: 5986226461941927580
+    second: uppercut_31
+  - first:
+      213: 3160505840213809482
+    second: uppercut_32
+  - first:
+      213: 7627967410923916299
+    second: uppercut_33
+  - first:
+      213: -3201129474922821686
+    second: uppercut_34
+  - first:
+      213: -2081661098432184567
+    second: uppercut_35
+  - first:
+      213: -4233210446688955566
+    second: uppercut_36
+  - first:
+      213: 8426249801145394302
+    second: uppercut_37
+  - first:
+      213: -4966962416864511635
+    second: uppercut_38
+  - first:
+      213: -9092881665220868263
+    second: uppercut_39
+  - first:
+      213: 3829128553413277590
+    second: uppercut_40
+  - first:
+      213: -6454192865214547908
+    second: uppercut_41
+  - first:
+      213: -633501892237978901
+    second: uppercut_42
+  - first:
+      213: 9196441495121927444
+    second: uppercut_43
+  - first:
+      213: 8231419635744714425
+    second: uppercut_44
+  - first:
+      213: -2525156120855690680
+    second: uppercut_45
+  - first:
+      213: 1284976918995560707
+    second: uppercut_46
+  - first:
+      213: -5618965495740710471
+    second: uppercut_47
+  - first:
+      213: -238017915261859987
+    second: uppercut_48
+  - first:
+      213: -8189622567075162520
+    second: uppercut_49
+  - first:
+      213: -5452953207648311761
+    second: uppercut_50
+  - first:
+      213: 8082825364700774978
+    second: uppercut_51
+  - first:
+      213: 8315056653018983945
+    second: uppercut_52
+  - first:
+      213: -7034843254982959300
+    second: uppercut_53
+  - first:
+      213: 5086997026332178932
+    second: uppercut_54
+  - first:
+      213: -4643448102134186399
+    second: uppercut_55
+  - first:
+      213: 6368809284141765596
+    second: uppercut_56
+  - first:
+      213: 5700308338041185031
+    second: uppercut_57
+  - first:
+      213: 5308716440066917144
+    second: uppercut_58
+  - first:
+      213: -4873823869366285656
+    second: uppercut_59
+  - first:
+      213: -381932831984312729
+    second: uppercut_60
+  - first:
+      213: 529238765254535478
+    second: uppercut_61
+  - first:
+      213: 1263702435496463650
+    second: uppercut_62
+  - first:
+      213: 3469710756847114380
+    second: melee_uppercut_000
+  - first:
+      213: -8087858464276428696
+    second: melee_uppercut_001
+  - first:
+      213: 7122225959656838736
+    second: melee_uppercut_002
+  - first:
+      213: -7569313985475915976
+    second: melee_uppercut_003
+  - first:
+      213: 2370413629081914202
+    second: melee_uppercut_004
+  - first:
+      213: 7547846145094020014
+    second: melee_uppercut_005
+  - first:
+      213: -3458291593367902303
+    second: melee_uppercut_006
+  - first:
+      213: -1069417999055654076
+    second: melee_uppercut_007
+  - first:
+      213: -6344942684254458963
+    second: melee_uppercut_008
+  - first:
+      213: 1877602267730603931
+    second: melee_uppercut_009
+  - first:
+      213: -2747414089907176463
+    second: melee_uppercut_010
+  - first:
+      213: 2296001120621212077
+    second: melee_uppercut_011
+  - first:
+      213: 1085641178233487179
+    second: melee_uppercut_012
+  - first:
+      213: 423836318027609499
+    second: melee_uppercut_013
+  - first:
+      213: -6622874359013495568
+    second: melee_uppercut_014
+  - first:
+      213: -641076855578447002
+    second: melee_uppercut_015
+  - first:
+      213: 5431608444492970618
+    second: melee_uppercut_016
+  - first:
+      213: 7520256614610276012
+    second: melee_uppercut_017
+  - first:
+      213: 5616481911526715120
+    second: melee_uppercut_018
+  - first:
+      213: 8229907641788098288
+    second: melee_uppercut_019
+  - first:
+      213: 3529815032397109380
+    second: melee_uppercut_020
+  - first:
+      213: 8484731280160160392
+    second: melee_uppercut_021
+  - first:
+      213: 1506715551716279738
+    second: melee_uppercut_022
+  - first:
+      213: -6593336709039009352
+    second: melee_uppercut_023
+  - first:
+      213: 1226638422451677243
+    second: melee_uppercut_024
+  - first:
+      213: 8191572288005541318
+    second: melee_uppercut_025
+  - first:
+      213: 2175079850651720022
+    second: melee_uppercut_026
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: melee_uppercut_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88593fcc83e62030800000000000000
+      internalID: 3469710756847114380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_001
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868ca2bf39722cf80800000000000000
+      internalID: -8087858464276428696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_002
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056596f66ca37d260800000000000000
+      internalID: 7122225959656838736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_003
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fcf4eb80564f690800000000000000
+      internalID: -7569313985475915976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_004
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b0c2cf2a665e020800000000000000
+      internalID: 2370413629081914202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_005
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab61a924165fb860800000000000000
+      internalID: 7547846145094020014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7269f5e1ea100d0800000000000000
+      internalID: -3458291593367902303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_007
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443f0e1fef9a821f0800000000000000
+      internalID: -1069417999055654076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_008
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabacc0ee3c32f7a0800000000000000
+      internalID: -6344942684254458963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_009
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fec8580559e0a10800000000000000
+      internalID: 1877602267730603931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_010
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbfd2011793fd9d0800000000000000
+      internalID: -2747414089907176463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_011
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1b68ebad80ddf10800000000000000
+      internalID: 2296001120621212077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fb42e46e8f01f00800000000000000
+      internalID: 1085641178233487179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_013
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95f1fab2e4c1e500800000000000000
+      internalID: 423836318027609499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_014
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc25f62cd2d614a0800000000000000
+      internalID: -6622874359013495568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_015
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663b5851fff6a17f0800000000000000
+      internalID: -641076855578447002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_016
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7af3053a13f06b40800000000000000
+      internalID: 5431608444492970618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_017
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae80a50c815d5860800000000000000
+      internalID: 7520256614610276012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fee4f78a80c1fd40800000000000000
+      internalID: 5616481911526715120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_019
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f66d037561863270800000000000000
+      internalID: 8229907641788098288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_020
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4881dd8f11c6cf030800000000000000
+      internalID: 3529815032397109380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_021
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a77903522dfb570800000000000000
+      internalID: 8484731280160160392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_022
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab50b95bfcde8e410800000000000000
+      internalID: 1506715551716279738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_023
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1df253233cf74a0800000000000000
+      internalID: -6593336709039009352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38e31e6525e50110800000000000000
+      internalID: 1226638422451677243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_025
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd018a589f4ea170800000000000000
+      internalID: 8191572288005541318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melee_uppercut_026
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6599430a99f6f2e10800000000000000
+      internalID: 2175079850651720022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      melee_uppercut_000: 3469710756847114380
+      melee_uppercut_001: -8087858464276428696
+      melee_uppercut_002: 7122225959656838736
+      melee_uppercut_003: -7569313985475915976
+      melee_uppercut_004: 2370413629081914202
+      melee_uppercut_005: 7547846145094020014
+      melee_uppercut_006: -3458291593367902303
+      melee_uppercut_007: -1069417999055654076
+      melee_uppercut_008: -6344942684254458963
+      melee_uppercut_009: 1877602267730603931
+      melee_uppercut_010: -2747414089907176463
+      melee_uppercut_011: 2296001120621212077
+      melee_uppercut_012: 1085641178233487179
+      melee_uppercut_013: 423836318027609499
+      melee_uppercut_014: -6622874359013495568
+      melee_uppercut_015: -641076855578447002
+      melee_uppercut_016: 5431608444492970618
+      melee_uppercut_017: 7520256614610276012
+      melee_uppercut_018: 5616481911526715120
+      melee_uppercut_019: 8229907641788098288
+      melee_uppercut_020: 3529815032397109380
+      melee_uppercut_021: 8484731280160160392
+      melee_uppercut_022: 1506715551716279738
+      melee_uppercut_023: -6593336709039009352
+      melee_uppercut_024: 1226638422451677243
+      melee_uppercut_025: 8191572288005541318
+      melee_uppercut_026: 2175079850651720022
+      uppercut_0: 3059609763556844199
+      uppercut_1: -5029236590022502257
+      uppercut_10: -2770037157680167924
+      uppercut_11: -1226474924829297864
+      uppercut_12: 7941619588236057960
+      uppercut_13: 2603593888829920765
+      uppercut_14: -4027971287403064299
+      uppercut_15: 4866715860013430598
+      uppercut_16: -1742492260595701836
+      uppercut_17: -8628081550518263039
+      uppercut_18: 7812440350529641273
+      uppercut_19: 854769480542807375
+      uppercut_2: -384415484906886151
+      uppercut_20: -2342318327408289650
+      uppercut_21: -3309890646421744242
+      uppercut_22: 971898481686453095
+      uppercut_23: 8637699958405898385
+      uppercut_24: 4955601528526892404
+      uppercut_25: -7142136873899028021
+      uppercut_26: 1223396437860498279
+      uppercut_27: -2647930549930454794
+      uppercut_28: 1204482192850253324
+      uppercut_29: 777091501039056717
+      uppercut_3: -7196614772504596566
+      uppercut_30: -8857442043724427425
+      uppercut_31: 5986226461941927580
+      uppercut_32: 3160505840213809482
+      uppercut_33: 7627967410923916299
+      uppercut_34: -3201129474922821686
+      uppercut_35: -2081661098432184567
+      uppercut_36: -4233210446688955566
+      uppercut_37: 8426249801145394302
+      uppercut_38: -4966962416864511635
+      uppercut_39: -9092881665220868263
+      uppercut_4: -5620748930331980793
+      uppercut_40: 3829128553413277590
+      uppercut_41: -6454192865214547908
+      uppercut_42: -633501892237978901
+      uppercut_43: 9196441495121927444
+      uppercut_44: 8231419635744714425
+      uppercut_45: -2525156120855690680
+      uppercut_46: 1284976918995560707
+      uppercut_47: -5618965495740710471
+      uppercut_48: -238017915261859987
+      uppercut_49: -8189622567075162520
+      uppercut_5: -1065705033657583174
+      uppercut_50: -5452953207648311761
+      uppercut_51: 8082825364700774978
+      uppercut_52: 8315056653018983945
+      uppercut_53: -7034843254982959300
+      uppercut_54: 5086997026332178932
+      uppercut_55: -4643448102134186399
+      uppercut_56: 6368809284141765596
+      uppercut_57: 5700308338041185031
+      uppercut_58: 5308716440066917144
+      uppercut_59: -4873823869366285656
+      uppercut_6: -7624818851681457667
+      uppercut_60: -381932831984312729
+      uppercut_61: 529238765254535478
+      uppercut_62: 1263702435496463650
+      uppercut_7: -5485582196978709581
+      uppercut_8: 6789594244871920516
+      uppercut_9: 3957213641448945049
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
