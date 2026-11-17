@@ -11,6 +11,7 @@ public class GameManager : MonoBehaviour
     public GameObject winPanel;
     public static GameManager instance;
 
+
     public int round;
     public int maxRound;
     public float gameTime;
@@ -23,8 +24,9 @@ public class GameManager : MonoBehaviour
 
     public Player player;
     public PoolManager pool;
+    public UpGradePool upgradePool;
     
-    void Start()
+    void Awake()
     {
         instance = this;
     }
@@ -54,17 +56,19 @@ public class GameManager : MonoBehaviour
     public void PauseGame()
     {
         gameTime = 0;
-        Time.timeScale = 0f; // ������Ϸ����        
+        Time.timeScale = 0f;        
         if (round < maxRound)
-        restPanel.SetActive(true);
+        {
+            upgradePool.OnGet();
+            restPanel.SetActive(true);
+        }
         else
         winPanel.SetActive(true);
     }
 
     public void ResumeGame()
     {
-       
-        Time.timeScale = 1f; // �ָ���Ϸ����
+        Time.timeScale = 1f; 
         restPanel.SetActive(false);
         round += 1;
         roundText.text = "round " + round;
@@ -94,4 +98,6 @@ public class GameManager : MonoBehaviour
     {
         gameTime = winTime;
     }
+
+    
 }
