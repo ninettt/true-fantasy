@@ -6,27 +6,32 @@ using UnityEngine.UI;
 
 public class Player : MonoBehaviour
 {
+    public SpriteRenderer sprite;
     public Slider healthSlider;
-
+    public Eye eye;
+    public CircleCollider2D PickUp;
+    Rigidbody2D rid;
+    [Header("输入")]
     public Vector2 inputVec;
+    public float button;
+    public bool dashTriggered;
+    [Header("属性")]
+    public float MaxHealth;
+    public float Health;
     public float speed;
     public float damage;
     public int DashLv;
-    public Eye eye;
-    public float button;
+    public float Dashtime;
+    public float Dashspeed;
+    public float DashWait;
+    [Header("状态")]
     public float DamTime;
-    public float knockTime;
     public float LastDamTime;
-    public float Health;
-    public float MaxHealth;
-
-    public CircleCollider2D PickUp;
+    public float LastDashTime;
+    public float knockTime;
     public float PickRm;
-
-    Rigidbody2D rid;
-   public SpriteRenderer sprite;
-    
-
+    public bool isDashing;
+    public float AtDashTime;
 
     private void Awake()
     {
@@ -41,14 +46,28 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
+        AtDashTime = Mathf.Max(AtDashTime - Time.deltaTime, 0);
+        if (DashLv > 0 && AtDashTime > 0)
+            isDashing = true;
+        else
+        {
+            isDashing = false;
+            if(DashLv > 0 && dashTriggered && (GameManager.instance.gameTime - LastDashTime) > DashWait)
+            {
+                AtDashTime = Dashtime;
+                LastDashTime = GameManager.instance.gameTime;
+            }
+        }
         PickUp.radius = PickRm;
+        dashTriggered = false;
     }
 
     private void FixedUpdate()
     {
+
         if ((GameManager.instance.gameTime - LastDamTime) < knockTime)
             return;
-        rid.linearVelocity = inputVec * speed;
+        rid.linearVelocity = inputVec * speed * (isDashing ? Dashspeed : 1);
     }
 
     private void LateUpdate()
@@ -56,25 +75,33 @@ public class Player : MonoBehaviour
         sprite.flipX = eye.world.x < transform.position.x;
     }
 
-    private void OnCollisionStay2D(Collision2D collision)
+    public void TakeDamage(float damage ,Vector2 knockDir = default(Vector2), float knock = 0)
     {
-        if (collision.gameObject.CompareTag("Enemy"))
-        {
-            Enemy enemy = collision.gameObject.GetComponent<Enemy>();
-            if ((GameManager.instance.gameTime - LastDamTime) < DamTime)
+        if ((GameManager.instance.gameTime - LastDamTime) < DamTime)
                 return;
-            Health -= enemy.damage;
+            Health -= damage;
             healthSlider.value = (float)Health / MaxHealth;
             if (Health > 0)
             {
-                Vector2 knockDir = (transform.position - enemy.transform.position).normalized;
-                rid.linearVelocity = knockDir * enemy.knock;
+                if (knock > 0)
+                {
+                    rid.linearVelocity = knockDir * knock;
+                }
                 LastDamTime = GameManager.instance.gameTime;
             }
             else
             {
                 GameManager.instance.Over();
             }
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            Enemy enemy = collision.gameObject.GetComponent<Enemy>();
+            Vector2 knockDir = (transform.position - enemy.transform.position).normalized;
+            TakeDamage(enemy.damage , knockDir, enemy.knock);
         }
     }
 
@@ -90,8 +117,15 @@ public class Player : MonoBehaviour
     {
         inputVec = input.Get<Vector2>();
     }
- void OnButton(InputValue input)
+    void OnButton(InputValue input)
     {
         button = input.Get<float>();
+    }
+    void OnDashButton(InputValue input)
+    {
+    if (input.Get<float>() > 0)
+        {
+            dashTriggered = true;
+        }
     }
 }

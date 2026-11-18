@@ -171,8 +171,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 064e01230a8c370409cea8e8d7388892, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  speed: 1
+  Id: 0
+  speed: 2
   maxhealth: 20
   health: 0
   damage: 30
   knock: 10
+  firespeed: 0
+  firetimer: 0
+  distance: 0

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class Bullet : MonoBehaviour
 {
+    public string targetTag;
     public float damage;
     public float per;
     public float speed;
@@ -35,10 +36,13 @@ public class Bullet : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Enemy"))
+        if (collision.CompareTag(targetTag))
         {
             per--;
+            if (collision.CompareTag("Enemy"))
             collision.GetComponent<Enemy>().TakeDamage(damage);
+            else if (collision.CompareTag("Player"))
+            collision.GetComponent<Player>().TakeDamage(damage);
 
             if (per < 0)
             {

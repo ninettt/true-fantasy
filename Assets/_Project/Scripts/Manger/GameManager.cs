@@ -73,7 +73,10 @@ public class GameManager : MonoBehaviour
         round += 1;
         roundText.text = "round " + round;
         nextUpTime = 0;
-        GameManager.instance.player.LastDamTime = 0;
+        player.LastDamTime = 0;
+        player.dashTriggered = false;
+        player.AtDashTime = 0;
+        player.LastDashTime = 0;
     }
 
     public void Again()
