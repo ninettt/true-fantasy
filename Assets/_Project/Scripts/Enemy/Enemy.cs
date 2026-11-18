@@ -87,7 +87,7 @@ public class Enemy : MonoBehaviour
 
     void Fire()
     {
-        Transform bullet = GameManager.instance.pool.Get(3).transform;
+        Transform bullet = GameManager.instance.pool.Get(1).transform;
         bullet.position = transform.position;
         bullet.rotation = Quaternion.FromToRotation(Vector2.up, (player.position - transform.position).normalized);
         bullet.GetComponent<Bullet>().Init((player.position - transform.position).normalized);

@@ -189,8 +189,10 @@ MonoBehaviour:
   targetTag: Enemy
   damage: 10
   per: 0
+  intPer: 1
   speed: 10
-  intPer: 0
+  rebound: 0
+  intRebound: 1
 --- !u!50 &4989556563488479619
 Rigidbody2D:
   serializedVersion: 5

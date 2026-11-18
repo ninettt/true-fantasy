@@ -4,9 +4,11 @@ public class Bullet : MonoBehaviour
 {
     public string targetTag;
     public float damage;
-    public float per;
+    public int per;
+    public int intPer;
     public float speed;
-    public float intPer;
+    public int rebound;
+    public int intRebound;
 
 
     Rigidbody2D rigid;
@@ -28,6 +30,7 @@ public class Bullet : MonoBehaviour
     {
         
         per = intPer;
+        rebound = intRebound;
 
         if (per >= 0)
         {
@@ -59,7 +62,13 @@ public class Bullet : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Wall"))
         {
-            
+            rebound--;
+            if (rebound < 0)
+            {
+                rigid.linearVelocity = Vector2.zero;
+                gameObject.SetActive(false);
+                return;
+            }
             rigid.linearVelocity = Vector2.Reflect(-collision.relativeVelocity.normalized, collision.GetContact(0).normal) * speed;
             transform.up = rigid.linearVelocity;
         }

@@ -18,20 +18,20 @@ public class Summon : MonoBehaviour
     
     void Update()
     {
-        
-
         time += Time.deltaTime;
-        
         if (time > summonTime)
         {
             time = 0;
-            Spawn();
+            if (GameManager.instance.round == 1)
+            Spawn(0);
+            else
+            Spawn(Random.Range(0, 2));
         }
     }
 
-    void Spawn()
+    void Spawn(int id)
     {
-        GameObject enemy = GameManager.instance.pool.Get(1);
+        GameObject enemy = GameManager.instance.pool.Enemy(id);
         enemy.transform.position = Random.insideUnitCircle * summonRm;
         enemy.GetComponent<Enemy>().Init();
     }
