@@ -21,6 +21,8 @@ public class Player : MonoBehaviour
     public float speed;
     public float damage;
     public int DashLv;
+    public int per;
+    public int rebound;
     public float Dashtime;
     public float Dashspeed;
     public float DashWait;

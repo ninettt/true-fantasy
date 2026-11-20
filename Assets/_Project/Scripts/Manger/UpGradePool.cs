@@ -84,8 +84,19 @@ public class UpGradePool : MonoBehaviour
             case UpgradeKind.health:
                 player.Health += picked.value;
                 break;
-            case UpgradeKind.DashLv:
-                player.DashLv += 1;
+            case UpgradeKind.per:
+                player.per += (int)picked.value;
+                break;
+            case UpgradeKind.rebound:
+                player.rebound += (int)picked.value;
+                break;
+            case UpgradeKind.Skill:
+                switch (picked.skillKind)
+                {
+                    case SkillKind.dash:
+                        player.DashLv++;
+                        break;
+                }
                 break;
         }
         GameManager.instance.ResumeGame();
@@ -118,7 +129,7 @@ public class UpGradePool : MonoBehaviour
         List<Upgrade> upgradeList = upgrades.ToList();
         if (player != null)
         {
-            upgradeList.RemoveAll(u => u.kind == UpgradeKind.DashLv && player.DashLv >= 1);
+            upgradeList.RemoveAll(u => u.skillKind == SkillKind.dash && player.DashLv >= 1);
         }
 
         // 可选升级可能少于卡片数量，取两者的较小值，避免索引越界

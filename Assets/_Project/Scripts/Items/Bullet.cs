@@ -5,10 +5,8 @@ public class Bullet : MonoBehaviour
     public string targetTag;
     public float damage;
     public int per;
-    public int intPer;
     public float speed;
     public int rebound;
-    public int intRebound;
 
 
     Rigidbody2D rigid;
@@ -26,7 +24,7 @@ public class Bullet : MonoBehaviour
         }
     }
 
-    public void Init(Vector2 dir)
+    public void Init(Vector2 dir ,int intPer = 0, int intRebound = 0)
     {
         
         per = intPer;

@@ -4,9 +4,11 @@ using UnityEngine;
 public class Enemy : MonoBehaviour
 {
     public int Id;
+    public int weight;
     Transform player;
     Rigidbody2D rid;
     SpriteRenderer sprite;
+    public Vector2 dir;
     public float speed;
     public float maxhealth;
     public float health;
@@ -15,6 +17,8 @@ public class Enemy : MonoBehaviour
     public float firespeed;
     public float firetimer;
     public float distance;
+    public bool isBoom;
+    public float boomRm;
 
 
 
@@ -33,33 +37,74 @@ public class Enemy : MonoBehaviour
 
     void Update()
     {
-        if (Id == 1)
+        switch (Id)
         {
+            case 0:
+                break;
+            case 1:
             firetimer += Time.deltaTime;
             if (firetimer > firespeed)
             {
                 firetimer = 0;
                 Fire();
             }
+                break;
+            case 2:
+            if (isBoom)
+            {
+                if (firetimer < firespeed)
+                {
+                    firetimer += Time.deltaTime;
+                }
+                else
+                {
+                    if (Vector2.Distance(transform.position, player.position) < boomRm)
+                    {
+                        GameManager.instance.player.TakeDamage(damage, dir, knock);
+                    }
+                    isBoom = false;
+                    firetimer = 0;
+                    gameObject.SetActive(false);
+                }
+            }
+                break;
         }
     }
 
     private void FixedUpdate()
     {
-        Vector2 dir = (player.position - transform.position).normalized;
+        dir = (player.position - transform.position).normalized;
         switch (Id)
         {
             case 0:
                 rid.linearVelocity = dir * speed;
                 break;
             case 1:
-            if (Vector2.Distance(transform.position, player.position) < distance)
+                if (Vector2.Distance(transform.position, player.position) < distance)
                 {
                     rid.linearVelocity = dir * -speed;
                 }
-            else
+                else
                 {
                     rid.linearVelocity = Vector2.zero;
+                }
+
+                break;
+            case 2:
+                if (Vector2.Distance(transform.position, player.position) > distance && !isBoom)
+                {
+                    rid.linearVelocity = dir * speed;
+                }
+                else
+                {
+                    if (isBoom)
+                    {
+                        rid.linearVelocity = Vector2.zero;
+                    }
+                    else
+                    {
+                        isBoom = true;
+                    }
                 }
                 break;
         }

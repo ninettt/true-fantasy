@@ -12,7 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ed34d24df79a834e9e98234fded537d, type: 3}
   m_Name: Dash
   m_EditorClassIdentifier: Assembly-CSharp::Upgrade
+  icon: {fileID: 0}
   cardName: "\u51B2\u523A"
   kind: 3
   value: 1
   desc: "\u6280\u80FD"
+  skillKind: 1
