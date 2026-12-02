@@ -6,7 +6,7 @@ public class Skill : MonoBehaviour
     [Header("电球")]
     public Transform LightballPos;
     public float Lightballspeed;
-    public float Lightballcount;
+    public int Lightballcount;
     void Start()
     {
         player = GetComponent<Player>();

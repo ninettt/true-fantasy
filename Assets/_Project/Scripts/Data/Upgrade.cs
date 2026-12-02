@@ -13,7 +13,7 @@ public class Upgrade : ScriptableObject
 }
 public enum UpgradeKind
 {
-    damage,speed,health,per,rebound,Skill
+    damage,speed,health,per,rebound,split,tracking,chain,Skill
 }
 
 public enum SkillKind

@@ -7,6 +7,7 @@ using UnityEngine.UI;
 public class Player : MonoBehaviour
 {
     public SpriteRenderer sprite;
+    public SpriteRenderer weaponSprite;
     public Slider healthSlider;
     public Eye eye;
     public CircleCollider2D PickUp;
@@ -23,6 +24,9 @@ public class Player : MonoBehaviour
     public int DashLv;
     public int per;
     public int rebound;
+    public int splitCount;
+    public float tracking;
+    public int chain;
     public float Dashtime;
     public float Dashspeed;
     public float DashWait;
@@ -48,6 +52,9 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
+        LastDamTime += Time.deltaTime;
+        if (dashTriggered)
+        print("ccc");
         AtDashTime = Mathf.Max(AtDashTime - Time.deltaTime, 0);
         if (DashLv > 0 && AtDashTime > 0)
             isDashing = true;
@@ -67,7 +74,7 @@ public class Player : MonoBehaviour
     private void FixedUpdate()
     {
 
-        if ((GameManager.instance.gameTime - LastDamTime) < knockTime)
+        if (LastDamTime < knockTime && GameManager.instance.Game)
             return;
         rid.linearVelocity = inputVec * speed * (isDashing ? Dashspeed : 1);
     }
@@ -79,7 +86,7 @@ public class Player : MonoBehaviour
 
     public void TakeDamage(float damage ,Vector2 knockDir = default(Vector2), float knock = 0)
     {
-        if ((GameManager.instance.gameTime - LastDamTime) < DamTime)
+        if (LastDamTime < DamTime)
                 return;
             Health -= damage;
             healthSlider.value = (float)Health / MaxHealth;
@@ -89,7 +96,7 @@ public class Player : MonoBehaviour
                 {
                     rid.linearVelocity = knockDir * knock;
                 }
-                LastDamTime = GameManager.instance.gameTime;
+                LastDamTime = 0;
             }
             else
             {
@@ -104,6 +111,12 @@ public class Player : MonoBehaviour
             Enemy enemy = collision.gameObject.GetComponent<Enemy>();
             Vector2 knockDir = (transform.position - enemy.transform.position).normalized;
             TakeDamage(enemy.damage , knockDir, enemy.knock);
+        }
+        if (collision.gameObject.CompareTag("Boss"))
+        {
+            Boss boss = collision.gameObject.GetComponent<Boss>();
+            Vector2 knockDir = (transform.position - boss.transform.position).normalized;
+            TakeDamage(boss.damage , knockDir, boss.knock);
         }
     }
 

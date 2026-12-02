@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Upgrade
   icon: {fileID: 0}
   cardName: "\u51B2\u523A"
-  kind: 3
+  kind: 5
   value: 1
   desc: "\u6280\u80FD"
   skillKind: 1

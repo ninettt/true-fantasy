@@ -90,6 +90,15 @@ public class UpGradePool : MonoBehaviour
             case UpgradeKind.rebound:
                 player.rebound += (int)picked.value;
                 break;
+            case UpgradeKind.split:
+                player.splitCount += (int)picked.value;
+                break;
+            case UpgradeKind.tracking:
+                player.tracking += picked.value;
+                break;
+            case UpgradeKind.chain:
+                player.chain += (int)picked.value;
+                break;
             case UpgradeKind.Skill:
                 switch (picked.skillKind)
                 {

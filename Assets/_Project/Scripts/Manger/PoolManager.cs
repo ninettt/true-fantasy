@@ -97,4 +97,25 @@ public class PoolManager : MonoBehaviour
         }
         return select;
     }
+
+    /// <summary>
+    /// 当前还活着的敌人数量。用于扇区模式判断"这间清空了没有"。
+    /// </summary>
+    public int CountActiveEnemies()
+    {
+        int count = 0;
+        if (enemyPools == null) return 0;
+
+        for (int i = 0; i < enemyPools.Length; i++)
+        {
+            var list = enemyPools[i];
+            if (list == null) continue;
+            for (int j = 0; j < list.Count; j++)
+            {
+                GameObject g = list[j];
+                if (g != null && g.activeSelf) count++;
+            }
+        }
+        return count;
+    }
 }

@@ -43,7 +43,11 @@ public class Weapon : MonoBehaviour
         Transform bullet = GameManager.instance.pool.Get(0).transform;
         bullet.position = transform.position;
         bullet.rotation = Quaternion.FromToRotation(Vector2.up, player.eye.eyeDir);
-        bullet.GetComponent<Bullet>().Init(player.eye.eyeDir, player.per, player.rebound);
+        // player.damage 没配（<=0）时传 -1，子弹沿用预制体上的伤害
+        float dmg = player.damage > 0f ? player.damage : -1f;
+
+        bullet.GetComponent<Bullet>().Init(player.eye.eyeDir, player.per, player.rebound, player.splitCount,
+                                           null, 0f, player.tracking, dmg, player.chain);
     }
 
 }
