@@ -19,6 +19,7 @@ public class TFBuildBoardUI : MonoBehaviour
     [Header("场景引用（由生成器赋值）")]
     public RectTransform boardRoot;          // 6×6 格子容器
     public RectTransform dragLayer;          // 拖动时的临时父层
+    public GameObject blockViewPrefab;       // 板上的积木对象（预制体）
     public Image[] cells = new Image[N * N]; // 行优先：index = y * N + x
     public TFBlockCard[] cards;              // 手牌槽位（固定 6 个）
     public TMP_Text[] statTexts;             // 0 已用 / 1 伤害 / 2 攻速 / 3 生命 / 4 移速
@@ -215,8 +216,21 @@ public class TFBuildBoardUI : MonoBehaviour
         }
 
         Stamp(p);
-        RefreshAll();
+        RefreshGrid();
+        RefreshStats();
         return legal;
+    }
+
+    /// <summary>把一块的视图对齐到它在数据里的位置（拖动结束用，避免重建整个板）。</summary>
+    public void SyncBlockView(PlacedBlock p, RectTransform rt)
+    {
+        if (p == null || rt == null) return;
+
+        int w, h;
+        Bounds(p.Def, p.Rotation, out w, out h);
+
+        rt.sizeDelta = new Vector2(w * cellSize, h * cellSize);
+        rt.anchoredPosition = new Vector2(p.OriginX * cellSize, -p.OriginY * cellSize);
     }
 
     public void Stamp(PlacedBlock p)
@@ -283,38 +297,65 @@ public class TFBuildBoardUI : MonoBehaviour
     {
         if (boardRoot == null) return;
 
-        // 收集现有的拖动层对象
-        var existing = new List<TFPlacedDrag>();
+        // 清掉旧的
+        var old = new List<GameObject>();
         for (int i = boardRoot.childCount - 1; i >= 0; i--)
         {
             var child = boardRoot.GetChild(i);
-            var drag = child.GetComponent<TFPlacedDrag>();
-            if (drag != null) existing.Add(drag);
+            if (child.GetComponent<TFPlacedDrag>() != null) old.Add(child.gameObject);
+        }
+        for (int i = 0; i < old.Count; i++)
+        {
+            if (old[i] == null) continue;
+#if UNITY_EDITOR
+            if (!Application.isPlaying) DestroyImmediate(old[i]);
+            else Destroy(old[i]);
+#else
+            Destroy(old[i]);
+#endif
         }
 
-        for (int i = 0; i < existing.Count; i++)
-        {
-            if (existing[i] != null)
-                DestroyImmediate(existing[i].gameObject);
-        }
+        if (blockViewPrefab == null) return;
 
         foreach (var p in placed)
         {
             int w, h;
             Bounds(p.Def, p.Rotation, out w, out h);
 
-            var go = new GameObject("Placed_" + p.Id, typeof(RectTransform), typeof(Image), typeof(TFPlacedDrag));
-            var rt = go.GetComponent<RectTransform>();
-            rt.SetParent(boardRoot, false);
+            var go = Instantiate(blockViewPrefab, boardRoot);
+            go.name = "Block_" + p.Id;
 
+            var rt = go.transform as RectTransform;
             rt.anchorMin = new Vector2(0f, 1f);
             rt.anchorMax = new Vector2(0f, 1f);
             rt.pivot = new Vector2(0f, 1f);
             rt.sizeDelta = new Vector2(w * cellSize, h * cellSize);
             rt.anchoredPosition = new Vector2(p.OriginX * cellSize, -p.OriginY * cellSize);
 
+            // 整块一个颜色，不是一个格子一个色
+            var img = go.GetComponent<Image>();
+            if (img != null)
+            {
+                Color c = StatColor(p.Def.Stat);
+                c.a = 0.82f;
+                img.color = c;
+                img.raycastTarget = true;
+            }
+
             var drag = go.GetComponent<TFPlacedDrag>();
+            if (drag == null) drag = go.AddComponent<TFPlacedDrag>();
             drag.Bind(this, p);
+        }
+    }
+
+    public Color StatColor(StatKind s)
+    {
+        switch (s)
+        {
+            case StatKind.Damage: return new Color(1f, 0.45f, 0.40f);
+            case StatKind.AttackSpeed: return new Color(0.40f, 0.90f, 1f);
+            case StatKind.Health: return new Color(0.55f, 1f, 0.62f);
+            default: return new Color(1f, 0.86f, 0.40f);
         }
     }
 
@@ -332,15 +373,12 @@ public class TFBuildBoardUI : MonoBehaviour
                 int id = grid[x, y];
                 var img = cells[i];
 
+                // 格子只画底色，不染成积木的颜色。
+                // 以前按 id 染色，导致积木和格子同色、拖动时糊成一团看不出边界。
                 if (id != 0)
-                {
-                    var p = placed.Find(q => q.Id == id);
-                    img.color = p != null ? p.Def.Color : new Color(0.5f, 0.5f, 0.5f);
-                }
+                    img.color = new Color(0.10f, 0.13f, 0.18f, 0.95f);
                 else
-                {
                     img.color = new Color(0.13f, 0.17f, 0.23f, 0.9f);
-                }
             }
         }
     }

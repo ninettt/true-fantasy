@@ -174,10 +174,14 @@ public static class TFBuildCanvasBuilder
             new Color(0.5f, 0.62f, 0.72f), font, TextAlignmentOptions.TopLeft);
         Place(legend, 0, -172, 300, 60);
 
+        // ---- 积木对象预制体 ----
+        var blockPrefab = BuildBlockPrefab();
+
         // ---- 主控 ----
         var board = canvasGo.AddComponent<TFBuildBoardUI>();
         board.boardRoot = boardRt;
         board.dragLayer = canvasRt;
+        board.blockViewPrefab = blockPrefab;
         board.cells = cells;
         board.cards = cards;
         board.statTexts = statTexts;
@@ -198,6 +202,29 @@ public static class TFBuildCanvasBuilder
     }
 
     // ------------------------------------------------------------------
+    /// <summary>把「一块积木长什么样」做成预制体，场景里放上去的都是它的实例。</summary>
+    static GameObject BuildBlockPrefab()
+    {
+        const string dir = "Assets/AI/Prefabs";
+        const string path = dir + "/BlockView.prefab";
+
+        Directory.CreateDirectory(dir);
+
+        var go = new GameObject("BlockView", typeof(RectTransform), typeof(Image));
+        var img = go.GetComponent<Image>();
+        img.color = Color.white;
+        img.raycastTarget = true;
+
+        var rt = go.transform as RectTransform;
+        rt.sizeDelta = new Vector2(Cell, Cell);
+
+        var prefab = PrefabUtility.SaveAsPrefabAsset(go, path);
+        Object.DestroyImmediate(go);
+
+        AssetDatabase.Refresh();
+        return prefab;
+    }
+
     static Image MakePanel(Transform parent, string name, Color color, Color baseColor)
     {
         var go = new GameObject(name, typeof(RectTransform), typeof(Image));

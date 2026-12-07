@@ -1,5 +1,7 @@
 // 手牌卡片：显示一块积木，并处理拖拽。
-// 挂在 Prefab / 场景里的 Card_0..5 上。
+//
+// 拖起来的时候，跟手的不是这张卡片本身，而是一个按积木真实形状拼出来的
+// 「影子」——和 BuildTest 里那个跟随鼠标的方块组合是一样的东西。
 
 using UnityEngine;
 using UnityEngine.UI;
@@ -17,8 +19,8 @@ public class TFBlockCard : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndD
     int index;
     RectTransform rt;
     Canvas canvas;
-    Transform originalParent;
-    int originalSibling;
+    CanvasGroup group;
+    GameObject ghost;
 
     public void Bind(TFBuildBoardUI owner, int cardIndex, TFBuildBoardUI.BlockDef def)
     {
@@ -34,65 +36,124 @@ public class TFBlockCard : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndD
     {
         rt = transform as RectTransform;
         canvas = GetComponentInParent<Canvas>();
+        group = GetComponent<CanvasGroup>();
+        if (group == null) group = gameObject.AddComponent<CanvasGroup>();
     }
 
     public void OnBeginDrag(PointerEventData e)
     {
         if (board == null || canvas == null) return;
 
-        originalParent = rt.parent;
-        originalSibling = rt.GetSiblingIndex();
-
-        // 拖到顶层，避免被手牌容器裁掉
-        rt.SetParent(canvas.transform, true);
-        rt.SetAsLastSibling();
-
-        var cg = GetComponent<CanvasGroup>();
-        if (cg == null) cg = gameObject.AddComponent<CanvasGroup>();
-        cg.blocksRaycasts = false;
+        var def = board.GetHandBlock(index);
+        if (def == null) return;
 
         board.dragCardIndex = index;
         board.dragPlaced = null;
 
-        MoveToPointer(e);
+        // 卡片留在原地，变半透明表示"正在被拖"
+        group.alpha = 0.35f;
+        group.blocksRaycasts = false;
+
+        BuildGhost(def);
+        MoveGhost(e);
     }
 
     public void OnDrag(PointerEventData e)
     {
         if (board == null || board.dragCardIndex != index) return;
-        MoveToPointer(e);
+        MoveGhost(e);
     }
 
     public void OnEndDrag(PointerEventData e)
     {
         if (board == null || board.dragCardIndex != index) return;
 
-        int ox, oy;
         var def = board.GetHandBlock(index);
+        int ox, oy;
 
-        bool placedOk = false;
         if (def != null && board.ScreenToOrigin(e.position, def, 0, out ox, out oy))
-            placedOk = board.PlaceFromHand(index, ox, oy) != null;
+            board.PlaceFromHand(index, ox, oy);
 
         board.dragCardIndex = -1;
 
-        var cg = GetComponent<CanvasGroup>();
-        if (cg != null) cg.blocksRaycasts = true;
+        group.alpha = 1f;
+        group.blocksRaycasts = true;
 
-        // 放回手牌容器（不管成没成功，容器会按数据重排）
-        rt.SetParent(originalParent, false);
-        rt.SetSiblingIndex(originalSibling);
-
+        KillGhost();
         board.RefreshAll();
     }
 
-    void MoveToPointer(PointerEventData e)
+    // ------------------------------------------------------------------
+
+    void BuildGhost(TFBuildBoardUI.BlockDef def)
     {
-        Vector2 local;
-        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                canvas.transform as RectTransform, e.position, null, out local))
+        KillGhost();
+
+        int w, h;
+        TFBuildBoardUI.Bounds(def, 0, out w, out h);
+
+        float cell = board.cellSize;
+
+        ghost = new GameObject("DragGhost", typeof(RectTransform));
+        var grt = ghost.transform as RectTransform;
+        grt.SetParent(board.dragLayer != null ? board.dragLayer : canvas.transform, false);
+        grt.anchorMin = new Vector2(0.5f, 0.5f);
+        grt.anchorMax = new Vector2(0.5f, 0.5f);
+        grt.pivot = new Vector2(0.5f, 0.5f);
+        grt.sizeDelta = new Vector2(w * cell, h * cell);
+        grt.localScale = Vector3.one * 1.04f;   // 稍微放大一点，看起来"被拿起来了"
+
+        Color baseColor = board.StatColor(def.Stat);
+
+        var cells = TFBuildBoardUI.GetCells(def, 0);
+        foreach (var c in cells)
         {
-            rt.anchoredPosition = local - new Vector2(rt.rect.width * 0.5f, -rt.rect.height * 0.5f);
+            var g = new GameObject("g", typeof(RectTransform), typeof(Image));
+            var gr = g.transform as RectTransform;
+            gr.SetParent(grt, false);
+
+            gr.anchorMin = new Vector2(0f, 1f);
+            gr.anchorMax = new Vector2(0f, 1f);
+            gr.pivot = new Vector2(0f, 1f);
+            gr.sizeDelta = new Vector2(cell - 4f, cell - 4f);
+            gr.anchoredPosition = new Vector2(c.x * cell + 2f, -(c.y * cell + 2f));
+
+            var img = g.GetComponent<Image>();
+            var col = baseColor;
+            col.a = 0.82f;
+            img.color = col;
+            img.raycastTarget = false;
+        }
+    }
+
+    void MoveGhost(PointerEventData e)
+    {
+        if (ghost == null) return;
+
+        Vector2 local;
+        var parentRt = ghost.transform.parent as RectTransform;
+        if (parentRt == null) return;
+
+        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                parentRt, e.position, null, out local))
+        {
+            (ghost.transform as RectTransform).anchoredPosition = local;
+        }
+    }
+
+    void KillGhost()
+    {
+        if (ghost != null) Destroy(ghost);
+        ghost = null;
+    }
+
+    void OnDisable()
+    {
+        KillGhost();
+        if (group != null)
+        {
+            group.alpha = 1f;
+            group.blocksRaycasts = true;
         }
     }
 }

@@ -1,6 +1,10 @@
 // 板上一块积木的可拖动视图。
-// 每个已放置的块在 boardRoot 下有一个这样的对象，覆盖它占的格子区域，
-// 按住它就能整体拖走改位置。
+//
+// 拖的时候：自己先藏起来，另建一个「影子」跟着鼠标走；
+// 松手：影子销毁、自己恢复、对齐回格子。
+//
+// 早先的版本是让积木自己跟手，但它和格子同色、又可能被别的层盖住，
+// 看上去就像「拖着一块空气」。用一个独立在顶层的影子就不会有这个问题。
 
 using UnityEngine;
 using UnityEngine.UI;
@@ -15,6 +19,7 @@ public class TFPlacedDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     Canvas canvas;
 
     Vector2 grabOffset;      // 按下时，指针相对这块左上角的偏移
+    GameObject ghost;        // 拖动期间跟着鼠标的影子
     bool dragging;
 
     public void Bind(TFBuildBoardUI owner, TFBuildBoardUI.PlacedBlock target)
@@ -28,10 +33,11 @@ public class TFPlacedDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         rt = transform as RectTransform;
         canvas = GetComponentInParent<Canvas>();
 
-        // 这一层只负责接点击，不参与渲染
         var img = GetComponent<Image>();
-        img.color = new Color(0f, 0f, 0f, 0f);
-        img.raycastTarget = true;
+        if (img != null)
+        {
+            img.raycastTarget = true;
+        }
     }
 
     public void OnBeginDrag(PointerEventData e)
@@ -41,31 +47,33 @@ public class TFPlacedDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         dragging = true;
         board.LiftBlock(block);
 
-        // 整块跟着手走
+        // 抓取偏移：指针相对这块左上角的位置
         Vector2 local;
         if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
                 board.boardRoot, e.position, null, out local))
         {
             grabOffset = local - rt.anchoredPosition;
         }
+
+        BuildGhost();
+        MoveGhost(e);
+
+        // 自己藏起来，只有影子在动
+        gameObject.SetActive(false);
     }
 
     public void OnDrag(PointerEventData e)
     {
-        if (!dragging || board == null) return;
-
-        Vector2 local;
-        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                board.boardRoot, e.position, null, out local))
-        {
-            rt.anchoredPosition = local - grabOffset;
-        }
+        if (!dragging) return;
+        MoveGhost(e);
     }
 
     public void OnEndDrag(PointerEventData e)
     {
-        if (!dragging || board == null) { dragging = false; return; }
+        if (!dragging) { dragging = false; return; }
         dragging = false;
+
+        KillGhost();
 
         if (block == null) return;
 
@@ -76,7 +84,6 @@ public class TFPlacedDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
                 board.boardRoot, e.position, null, out local))
         {
-            // 这块的中心落在哪一格
             float cx = local.x / board.cellSize;
             float cy = -local.y / board.cellSize;
 
@@ -89,6 +96,9 @@ public class TFPlacedDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         {
             board.DropBlock(new Vector2Int(block.OriginX, block.OriginY));
         }
+
+        gameObject.SetActive(true);
+        board.SyncBlockView(block, rt);
     }
 
     public void OnPointerClick(PointerEventData e)
@@ -96,5 +106,61 @@ public class TFPlacedDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         // 右键 = 拿回手牌
         if (e.button == PointerEventData.InputButton.Right && board != null && block != null)
             board.ReturnToHand(block);
+    }
+
+    // ------------------------------------------------------------------
+
+    void BuildGhost()
+    {
+        if (board == null || block == null) return;
+
+        int w, h;
+        TFBuildBoardUI.Bounds(block.Def, block.Rotation, out w, out h);
+
+        float cell = board.cellSize;
+
+        ghost = new GameObject("PlacedGhost", typeof(RectTransform), typeof(Image));
+        var grt = ghost.transform as RectTransform;
+
+        var parent = board.dragLayer != null ? board.dragLayer : canvas.transform;
+        grt.SetParent(parent, false);
+
+        grt.anchorMin = new Vector2(0.5f, 0.5f);
+        grt.anchorMax = new Vector2(0.5f, 0.5f);
+        grt.pivot = new Vector2(0.5f, 0.5f);
+        grt.sizeDelta = new Vector2(w * cell, h * cell);
+        grt.localScale = Vector3.one * 1.05f;
+
+        var img = ghost.GetComponent<Image>();
+        Color c = board.StatColor(block.Def.Stat);
+        c.a = 0.75f;
+        img.color = c;
+        img.raycastTarget = false;
+    }
+
+    void MoveGhost(PointerEventData e)
+    {
+        if (ghost == null) return;
+
+        var parentRt = ghost.transform.parent as RectTransform;
+        if (parentRt == null) return;
+
+        Vector2 local;
+        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                parentRt, e.position, null, out local))
+        {
+            (ghost.transform as RectTransform).anchoredPosition = local;
+        }
+    }
+
+    void KillGhost()
+    {
+        if (ghost != null) Destroy(ghost);
+        ghost = null;
+    }
+
+    void OnDisable()
+    {
+        KillGhost();
     }
 }

@@ -6,6 +6,7 @@ using UnityEngine.UI;
 
 public class Player : MonoBehaviour
 {
+    public TFShapeDemo tfShapeDemo;
     public SpriteRenderer sprite;
     public SpriteRenderer weaponSprite;
     public Slider healthSlider;
@@ -76,7 +77,7 @@ public class Player : MonoBehaviour
 
         if (LastDamTime < knockTime && GameManager.instance.Game)
             return;
-        rid.linearVelocity = inputVec * speed * (isDashing ? Dashspeed : 1);
+        rid.linearVelocity = inputVec * speed * tfShapeDemo.MoveMul * (isDashing ? Dashspeed : 1);
     }
 
     private void LateUpdate()
