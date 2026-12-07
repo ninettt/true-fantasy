@@ -62,3 +62,6 @@ crashlytics-build.properties
 # Unity 编辑器自动备份
 *.bak-*
 *.slnx
+
+# Obsidian（Docs 作为 vault 打开时生成的本地配置）
+.obsidian/
