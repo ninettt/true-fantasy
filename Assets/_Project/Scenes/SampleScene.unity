@@ -241,7 +241,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: -86, y: -10}
+  m_AnchoredPosition: {x: -85.99988, y: -10}
   m_SizeDelta: {x: 64, y: 96}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &9202936
@@ -9531,6 +9531,71 @@ RectTransform:
   m_AnchoredPosition: {x: 0.5, y: 0.5}
   m_SizeDelta: {x: 5, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &348078059
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 348078061}
+  - component: {fileID: 348078060}
+  m_Layer: 0
+  m_Name: BuildBoard
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &348078060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 348078059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cfa9cba068e30e499452e27ca408370, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TFShapeDemo
+  boardSize: 5
+  maxStack: 2
+  cell: 72
+  boardX: 120
+  boardY: 150
+  handX: 620
+  handY: 150
+  handStep: 84
+  perCellDamage: 3
+  perCellAttackSpeed: 2
+  perCellHealth: 8
+  perCellMove: 1.5
+  fullColor: {r: 1, g: 0.85, b: 0.35, a: 1}
+  okColor: {r: 0.4, g: 1, b: 0.7, a: 0.4}
+  badColor: {r: 1, g: 0.35, b: 0.35, a: 0.4}
+  visibleWhenStart: 0
+  pauseGameWhileOpen: 1
+  sumDamage: 0
+  sumAttackSpeed: 0
+  sumHealth: 0
+  sumMove: 0
+--- !u!4 &348078061
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 348078059}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 11.14308, y: -23.47705, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &359976909
 GameObject:
   m_ObjectHideFlags: 0
@@ -10684,7 +10749,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: 86, y: -10}
+  m_AnchoredPosition: {x: 85.99988, y: -10}
   m_SizeDelta: {x: 64, y: 96}
   m_Pivot: {x: 1, y: 0.5}
 --- !u!114 &494370514
@@ -12743,7 +12808,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &722120562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14917,6 +14982,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ac6311c1647fb94e887ad9b438985ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+  tfShapeDemo: {fileID: 348078060}
   sprite: {fileID: 985095208}
   weaponSprite: {fileID: 1056037874}
   healthSlider: {fileID: 1448607051}
@@ -30357,3 +30423,4 @@ SceneRoots:
   - {fileID: 911762780}
   - {fileID: 449109160}
   - {fileID: 722120563}
+  - {fileID: 348078061}
