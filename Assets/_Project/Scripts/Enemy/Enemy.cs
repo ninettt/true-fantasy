@@ -20,6 +20,21 @@ public class Enemy : MonoBehaviour
     public bool isBoom;
     public float boomRm;
 
+    [Header("受击反馈")]
+    [Tooltip("闪色持续多久")]
+    public float flashTime = 0.08f;
+    [Tooltip("受击时闪成什么颜色")]
+    public Color flashColor = new Color(1f, 0.45f, 0.45f, 1f);
+    [Tooltip("被推开的初速度")]
+    public float knockForce = 5f;
+    [Tooltip("这段时间内不追人，只后退（秒）")]
+    public float knockTime = 0.12f;
+
+    float flashTimer;
+    float knockUntil;
+    Vector2 knockVel;
+    Color baseColor;
+    bool hasBaseColor;
 
 
     private void Awake()
@@ -27,6 +42,8 @@ public class Enemy : MonoBehaviour
         rid = GetComponent<Rigidbody2D>();
         sprite = GetComponent<SpriteRenderer>();
         player = GameManager.instance.player.transform;
+        baseColor = sprite.color;
+        hasBaseColor = true;
     }
 
     private void Start()
@@ -37,6 +54,14 @@ public class Enemy : MonoBehaviour
 
     void Update()
     {
+        // 受击闪色恢复
+        if (flashTimer > 0f)
+        {
+            flashTimer -= Time.deltaTime;
+            if (flashTimer <= 0f && hasBaseColor)
+                sprite.color = baseColor;
+        }
+
         switch (Id)
         {
             case 0:
@@ -73,6 +98,13 @@ public class Enemy : MonoBehaviour
 
     private void FixedUpdate()
     {
+        // 受击硬直：这段时间里只后退，不追人
+        if (Time.time < knockUntil)
+        {
+            rid.linearVelocity = knockVel;
+            return;
+        }
+
         dir = (player.position - transform.position).normalized;
         switch (Id)
         {
@@ -115,12 +147,29 @@ public class Enemy : MonoBehaviour
         sprite.flipX = player.position.x < transform.position.x;
     }
 
-    public void TakeDamage(float damage)
+    public void TakeDamage(float damage, Vector2 hitDir = default)
     {
         health -= damage;
+
+        // ① 闪色：受击瞬间染成 flashColor，flashTime 后由 Update 恢复
+        if (hasBaseColor && sprite != null)
+            sprite.color = flashColor;
+        flashTimer = flashTime;
+
+        // ② 击退：沿子弹方向推一下，knockTime 内不追人
+        if (hitDir.sqrMagnitude > 0.0001f)
+        {
+            knockVel = hitDir.normalized * knockForce;
+            knockUntil = Time.time + knockTime;
+        }
+
         if (health <= 0)
         {
             GameManager.instance.pool.Get(2).transform.position = transform.position;
+            // 回池前把颜色复原，否则下次复用它还是红的
+            if (hasBaseColor && sprite != null) sprite.color = baseColor;
+            flashTimer = 0f;
+            knockUntil = 0f;
             gameObject.SetActive(false);
         }
     }
@@ -128,6 +177,9 @@ public class Enemy : MonoBehaviour
     public void Init()
     {
         health = maxhealth;
+        flashTimer = 0f;
+        knockUntil = 0f;
+        if (hasBaseColor && sprite != null) sprite.color = baseColor;
     }
 
     void Fire()

@@ -177,7 +177,7 @@ public class Bullet : MonoBehaviour
         if (collision.CompareTag("Enemy"))
         {
             var enemy = collision.GetComponent<Enemy>();
-            if (enemy != null) enemy.TakeDamage(damage);
+            if (enemy != null) enemy.TakeDamage(damage, lastDir);
         }
         else if (collision.CompareTag("Player"))
         {

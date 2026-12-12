@@ -1,4 +1,4 @@
-// 生成一个只有 TFShapeDemo 的场景，方便单独跑。
+// 生成一个 TFShapeDemo + Canvas 的场景，方便单独跑。
 // 菜单：True Fantasy / 建积木最小演示场景
 
 using UnityEditor;
@@ -8,6 +8,21 @@ using UnityEngine;
 public static class TFShapeDemoBuilder
 {
     const string ScenePath = "Assets/AI/Scenes/ShapeDemo.unity";
+
+    public static void AddCanvasToExistingScene()
+    {
+        var scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
+        TFShapeDemo demo = null;
+        foreach (var root in scene.GetRootGameObjects())
+        {
+            demo = root.GetComponentInChildren<TFShapeDemo>(true);
+            if (demo != null) break;
+        }
+        if (demo == null) throw new System.InvalidOperationException("ShapeDemo 场景中没有 TFShapeDemo。");
+
+        TFShapeDemoCanvasBuilder.CreateFor(demo);
+        EditorSceneManager.SaveScene(scene, ScenePath);
+    }
 
     [MenuItem("True Fantasy/建积木最小演示场景", false, 25)]
     public static void Build()
@@ -28,7 +43,8 @@ public static class TFShapeDemoBuilder
         camGo.tag = "MainCamera";
 
         var go = new GameObject("ShapeDemo");
-        go.AddComponent<TFShapeDemo>();
+        var demo = go.AddComponent<TFShapeDemo>();
+        TFShapeDemoCanvasBuilder.CreateFor(demo);
 
         System.IO.Directory.CreateDirectory("Assets/AI/Scenes");
         EditorSceneManager.SaveScene(scene, ScenePath);

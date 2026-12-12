@@ -8,6 +8,16 @@ public class Summon : MonoBehaviour
     public GameObject[] bos;
     public int bossCount;
 
+    [Header("刷怪位置")]
+    [Tooltip("勾上：围着玩家刷（开放地图）。不勾：围着世界原点刷（旧行为）")]
+    public bool spawnAroundPlayer = true;
+    [Tooltip("离玩家多远刷。要大于半个屏幕，不然会凭空出现在视野里")]
+    public float spawnRadius = 12f;
+
+    [Header("不限量")]
+    [Tooltip("勾上：不看回合配额，一直刷（开放地图用）")]
+    public bool endless = false;
+
     [Header("扇区配额（回合制）")]
     [Tooltip("第 1 回合刷几个")]
     public int baseQuota = 8;
@@ -53,8 +63,8 @@ public class Summon : MonoBehaviour
         return;
         if (!GameManager.instance.boss)
         {
-            // 刷满配额就停手，等玩家清场
-            if (RoundSpawnDone)
+            // 开放地图：不看配额，一直刷
+            if (!endless && RoundSpawnDone)
                 return;
 
             time += Time.deltaTime;
@@ -78,7 +88,21 @@ public class Summon : MonoBehaviour
     void Spawn(int id)
     {
         GameObject enemy = GameManager.instance.pool.Enemy(id);
-        enemy.transform.position = Random.insideUnitCircle * summonRm;
+        if (enemy == null) return;
+
+        if (spawnAroundPlayer && GameManager.instance.player != null)
+        {
+            // 围着玩家，在「刷怪半径」那一圈上随机取一点
+            Vector2 center = GameManager.instance.player.transform.position;
+            float ang = Random.Range(0f, Mathf.PI * 2f);
+            Vector2 dir = new Vector2(Mathf.Cos(ang), Mathf.Sin(ang));
+            enemy.transform.position = center + dir * spawnRadius;
+        }
+        else
+        {
+            enemy.transform.position = Random.insideUnitCircle * summonRm;
+        }
+
         enemy.GetComponent<Enemy>().Init();
     }
 

@@ -12,6 +12,7 @@ public class GameManager : MonoBehaviour
     public GameObject winPanel;
     public GameObject characterUI;
     public static GameManager instance;
+    public TFShapeDemo tfShapeDemo;
 
 
     public int round;
@@ -109,7 +110,8 @@ public class GameManager : MonoBehaviour
         if (round < maxRound)
         {
             upgradePool.OnGet();
-            restPanel.SetActive(true);
+            tfShapeDemo.Toggle();
+            tfShapeDemo.RefreshHand();
             if (gate != null) gate.Open();   // 这间清空了，开门
         }
         else
@@ -177,7 +179,7 @@ public class GameManager : MonoBehaviour
     public static int TotalRuns { get { return PlayerPrefs.GetInt("totalRuns", 0); } }
     public void Jump()
     {
-        gameTime = winTime;
+            summon.spawnedThisRound = summon.roundQuota;
     }
 
     

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fff19c4a464e5fc4ab5e8cd749a07c80, type: 3}
+  m_Name: Speed_Z
+  m_EditorClassIdentifier: Assembly-CSharp::TFShapeCardData
+  displayName: "Z\u5F62\u8FDE\u51FB"
+  description: "\u56DB\u683C\u6298\u7EBF"
+  cells:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  - {x: 1, y: 1}
+  - {x: 2, y: 1}
+  tint: {r: 0.35, g: 0.72, b: 1, a: 1}
+  stat: 1
+  valuePerCell: 20
+  copies: 8
+  drawWeight: 1

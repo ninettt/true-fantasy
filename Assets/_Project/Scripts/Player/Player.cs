@@ -3,9 +3,12 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using Unity.Cinemachine;
 
 public class Player : MonoBehaviour
 {
+    public CinemachineCamera cmCamera;
+    public GameObject cannon;
     public TFShapeDemo tfShapeDemo;
     public SpriteRenderer sprite;
     public SpriteRenderer weaponSprite;
@@ -39,6 +42,13 @@ public class Player : MonoBehaviour
     public float PickRm;
     public bool isDashing;
     public float AtDashTime;
+    [Header("缩放设置")]
+    public int bigger;   // 目标尺寸
+    public float smoothTime;  // 平滑时间（越小越快，0.5秒左右手感最好）    
+    private float currentVelocity = 0;
+    private float currentSize;
+    private float targetSize;
+    private float newSize;
 
     private void Awake()
     {
@@ -49,6 +59,7 @@ public class Player : MonoBehaviour
     void Start()
     {
         Health = MaxHealth;
+        targetSize = cmCamera.Lens.OrthographicSize + bigger;
     }
 
     private void Update()
@@ -70,6 +81,17 @@ public class Player : MonoBehaviour
         }
         PickUp.radius = PickRm;
         dashTriggered = false;
+
+        if (cannon.activeSelf)
+        {
+            newSize = Mathf.SmoothDamp(cmCamera.Lens.OrthographicSize, targetSize, ref currentVelocity, smoothTime);
+            cmCamera.Lens.OrthographicSize = newSize;   
+        }
+        else
+        {
+            newSize = Mathf.SmoothDamp(cmCamera.Lens.OrthographicSize, targetSize - bigger, ref currentVelocity, smoothTime);
+            cmCamera.Lens.OrthographicSize = newSize;
+        }
     }
 
     private void FixedUpdate()
@@ -77,7 +99,7 @@ public class Player : MonoBehaviour
 
         if (LastDamTime < knockTime && GameManager.instance.Game)
             return;
-        rid.linearVelocity = inputVec * speed * tfShapeDemo.MoveMul * (isDashing ? Dashspeed : 1);
+        rid.linearVelocity = inputVec * speed * GameManager.instance.tfShapeDemo.MoveMul * (isDashing ? Dashspeed : 1);
     }
 
     private void LateUpdate()
@@ -142,6 +164,13 @@ public class Player : MonoBehaviour
     if (input.Get<float>() > 0)
         {
             dashTriggered = true;
+        }
+    }
+    void OnCannonButton(InputValue input)
+    {
+        if (input.Get<float>() > 0)
+        {
+            cannon.SetActive(!cannon.activeSelf);
         }
     }
 }
