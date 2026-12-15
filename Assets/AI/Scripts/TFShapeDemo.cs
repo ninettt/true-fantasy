@@ -7,6 +7,7 @@ using UnityEngine.InputSystem;
 
 public class TFShapeDemo : MonoBehaviour
 {
+    Player player;
     // =====================================================================
     // Inspector 设置：平时主要调整这一组
     // =====================================================================
@@ -189,6 +190,7 @@ public class TFShapeDemo : MonoBehaviour
 
     void Start()
     {
+        player = GameManager.instance.player;
         // 找到子对象上的 Canvas 界面并绑定本脚本。
         if (canvasView == null) canvasView = GetComponentInChildren<TFShapeDemoCanvasView>(true);
         if (canvasView == null) Debug.LogWarning("请在 Hierarchy 中为 TFShapeDemo 生成 Canvas。", this);
@@ -225,6 +227,7 @@ public class TFShapeDemo : MonoBehaviour
         if (visible) ApplyPause();
         else 
         {
+            player.healthSlider.value = (float)player.Health / player.MaxHealth;
             GameManager.instance.ResumeGame();
             ReleasePause();
         }

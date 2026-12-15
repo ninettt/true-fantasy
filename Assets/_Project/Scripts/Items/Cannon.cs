@@ -36,11 +36,13 @@ public class Cannon : MonoBehaviour
             }
         }
         
-        if (timer == maxtimer && player.button == 1)
+        bool charging = player.button > 0.5f;
+        if (timer >= maxtimer && !charging)
             {
+                GameManager.instance.cameraShake.Shake(maxtime, 1f);
                 fireEffect.SetActive(true);
             }
-        if (player.button == 1)
+        if (charging)
         {
             timer += Time.deltaTime;
             if (timer > maxtimer)
@@ -54,5 +56,13 @@ public class Cannon : MonoBehaviour
             timer = 0f;
             firePoint.localScale = new Vector3(0, 0, 0);
         }
+
+        GameManager.instance.cameraShake.SetContinuous(fireEffect.activeSelf);
+    }
+
+    void OnDisable()
+    {
+        if (GameManager.instance != null && GameManager.instance.cameraShake != null)
+            GameManager.instance.cameraShake.SetContinuous(false);
     }
 }

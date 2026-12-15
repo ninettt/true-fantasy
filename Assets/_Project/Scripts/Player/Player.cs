@@ -22,6 +22,7 @@ public class Player : MonoBehaviour
     public bool dashTriggered;
     [Header("属性")]
     public float MaxHealth;
+    public float tureHealth;
     public float Health;
     public float speed;
     public float damage;
@@ -58,12 +59,13 @@ public class Player : MonoBehaviour
 
     void Start()
     {
-        Health = MaxHealth;
+        Health = tureHealth;
         targetSize = cmCamera.Lens.OrthographicSize + bigger;
     }
 
     private void Update()
     {
+        MaxHealth = tfShapeDemo.BonusHealth + tureHealth;
         LastDamTime += Time.deltaTime;
         if (dashTriggered)
         print("ccc");

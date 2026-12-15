@@ -827677,6 +827677,7 @@ MonoBehaviour:
   pool: {fileID: 887132908}
   upgradePool: {fileID: 1007928464}
   summon: {fileID: 1451140443}
+  cameraShake: {fileID: 519420034}
   useSectorMode: 1
   gate: {fileID: 761245926}
   startSpawn: {fileID: 1429405739}
@@ -828570,6 +828571,7 @@ GameObject:
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
   - component: {fileID: 519420033}
+  - component: {fileID: 519420034}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -828727,6 +828729,21 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!114 &519420034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fed2ca40b171d3c49b20a06269ebdb9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraShake
+  continuousInterval: 0.04
+  continuousPulseDuration: 0.07
+  continuousAmount: 0.16
 --- !u!1 &526746255
 GameObject:
   m_ObjectHideFlags: 0
@@ -833568,6 +833585,7 @@ MonoBehaviour:
   button: 0
   dashTriggered: 0
   MaxHealth: 100
+  tureHealth: 100
   Health: 0
   speed: 20
   damage: 0

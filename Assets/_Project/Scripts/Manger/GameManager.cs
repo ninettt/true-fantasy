@@ -32,6 +32,7 @@ public class GameManager : MonoBehaviour
     public PoolManager pool;
     public UpGradePool upgradePool;
     public Summon summon;
+    public CameraShake cameraShake;
 
     [Header("扇区模式")]
     [Tooltip("开启：每个回合靠「清空敌人」进升级。关闭：回到原来的「撑时间」玩法")]
@@ -48,6 +49,8 @@ public class GameManager : MonoBehaviour
     void Awake()
     {
         instance = this;
+        if (cameraShake == null) cameraShake = GetComponent<CameraShake>();
+        if (cameraShake == null) cameraShake = gameObject.AddComponent<CameraShake>();
     }
 
     void Start()
